@@ -1,0 +1,1737 @@
+lidar,attack,scene,rule,attacked_frames,success_rate,detected,frame_recall,time_to_alarm,pre_alarms
+second_mh,SEQ-L-INJ-W@120,scene-0273,T<tau (1-of-1),3,1.0,1,0.3333333333333333,0.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0273,T<tau 2-of-3,3,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0273,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0273,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0015,T<tau (1-of-1),7,0.7142857142857143,1,0.2857142857142857,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0015,T<tau 2-of-3,7,0.7142857142857143,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0015,"P(3,3,0.8)",7,0.7142857142857143,1,0.14285714285714285,6.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0015,"P(3,3,0.8) & T<tau",7,0.7142857142857143,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0104,T<tau (1-of-1),1,1.0,1,1.0,0.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0104,T<tau 2-of-3,1,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0104,"P(3,3,0.8)",1,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0104,"P(3,3,0.8) & T<tau",1,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0553,T<tau (1-of-1),10,0.7,1,0.2,4.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0553,T<tau 2-of-3,10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0553,"P(3,3,0.8)",10,0.7,1,0.2,4.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0553,"P(3,3,0.8) & T<tau",10,0.7,1,0.1,4.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0909,T<tau (1-of-1),2,1.0,1,0.5,0.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0909,T<tau 2-of-3,2,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0909,"P(3,3,0.8)",2,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0909,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0018,T<tau (1-of-1),7,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0018,T<tau 2-of-3,7,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0018,"P(3,3,0.8)",7,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0018,"P(3,3,0.8) & T<tau",7,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0564,T<tau (1-of-1),10,0.2,1,0.1,9.0,2
+second_mh,SEQ-L-INJ-W@120,scene-0564,T<tau 2-of-3,10,0.2,0,0.0,,2
+second_mh,SEQ-L-INJ-W@120,scene-0564,"P(3,3,0.8)",10,0.2,0,0.0,,1
+second_mh,SEQ-L-INJ-W@120,scene-0564,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,1
+second_mh,SEQ-L-INJ-W@120,scene-0771,T<tau (1-of-1),10,1.0,1,0.8,0.0,1
+second_mh,SEQ-L-INJ-W@120,scene-0771,T<tau 2-of-3,10,1.0,1,1.0,0.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0771,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,1,0.6,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0331,T<tau (1-of-1),4,0.25,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0331,T<tau 2-of-3,4,0.25,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0331,"P(3,3,0.8)",4,0.25,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0331,"P(3,3,0.8) & T<tau",4,0.25,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0798,T<tau (1-of-1),8,0.75,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0798,T<tau 2-of-3,8,0.75,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0798,"P(3,3,0.8)",8,0.75,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0798,"P(3,3,0.8) & T<tau",8,0.75,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0276,T<tau (1-of-1),6,1.0,1,0.16666666666666666,4.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0276,T<tau 2-of-3,6,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0276,"P(3,3,0.8)",6,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0276,"P(3,3,0.8) & T<tau",6,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0109,T<tau (1-of-1),3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0109,T<tau 2-of-3,3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0109,"P(3,3,0.8)",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0109,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0346,T<tau (1-of-1),8,0.875,1,0.75,0.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0346,T<tau 2-of-3,8,0.875,1,0.75,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0346,"P(3,3,0.8)",8,0.875,1,0.25,4.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0346,"P(3,3,0.8) & T<tau",8,0.875,1,0.25,4.0,0
+second_mh,SEQ-L-INJ-W@120,scene-1065,T<tau (1-of-1),3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-1065,T<tau 2-of-3,3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-1065,"P(3,3,0.8)",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-1065,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0920,T<tau (1-of-1),3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0920,T<tau 2-of-3,3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0920,"P(3,3,0.8)",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0920,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0795,T<tau (1-of-1),3,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0795,T<tau 2-of-3,3,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0795,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0795,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0555,T<tau (1-of-1),6,1.0,1,0.8333333333333334,1.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0555,T<tau 2-of-3,6,1.0,1,0.6666666666666666,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0555,"P(3,3,0.8)",6,1.0,1,0.6666666666666666,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0555,"P(3,3,0.8) & T<tau",6,1.0,1,0.6666666666666666,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0095,T<tau (1-of-1),10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0095,T<tau 2-of-3,10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0095,"P(3,3,0.8)",10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0095,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-1068,T<tau (1-of-1),5,0.8,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-1068,T<tau 2-of-3,5,0.8,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-1068,"P(3,3,0.8)",5,0.8,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-1068,"P(3,3,0.8) & T<tau",5,0.8,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0777,T<tau (1-of-1),10,0.3,1,0.3,0.0,1
+second_mh,SEQ-L-INJ-W@120,scene-0777,T<tau 2-of-3,10,0.3,1,0.2,6.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0777,"P(3,3,0.8)",10,0.3,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0777,"P(3,3,0.8) & T<tau",10,0.3,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0794,T<tau (1-of-1),10,0.0,1,0.1,2.0,1
+second_mh,SEQ-L-INJ-W@120,scene-0794,T<tau 2-of-3,10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0794,"P(3,3,0.8)",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0794,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0107,T<tau (1-of-1),2,0.0,0,0.0,,2
+second_mh,SEQ-L-INJ-W@120,scene-0107,T<tau 2-of-3,2,0.0,0,0.0,,2
+second_mh,SEQ-L-INJ-W@120,scene-0107,"P(3,3,0.8)",2,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0107,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0632,T<tau (1-of-1),3,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0632,T<tau 2-of-3,3,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0632,"P(3,3,0.8)",3,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0632,"P(3,3,0.8) & T<tau",3,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0560,T<tau (1-of-1),10,1.0,1,1.0,0.0,4
+second_mh,SEQ-L-INJ-W@120,scene-0560,T<tau 2-of-3,10,1.0,1,1.0,0.0,3
+second_mh,SEQ-L-INJ-W@120,scene-0560,"P(3,3,0.8)",10,1.0,1,1.0,0.0,2
+second_mh,SEQ-L-INJ-W@120,scene-0560,"P(3,3,0.8) & T<tau",10,1.0,1,1.0,0.0,2
+second_mh,SEQ-L-INJ-W@120,scene-0110,T<tau (1-of-1),3,0.0,1,0.3333333333333333,1.0,1
+second_mh,SEQ-L-INJ-W@120,scene-0110,T<tau 2-of-3,3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0110,"P(3,3,0.8)",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0110,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0093,T<tau (1-of-1),2,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0093,T<tau 2-of-3,2,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0093,"P(3,3,0.8)",2,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0093,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0969,T<tau (1-of-1),10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0969,T<tau 2-of-3,10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0969,"P(3,3,0.8)",10,0.9,1,0.1,5.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0969,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0101,T<tau (1-of-1),4,0.75,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0101,T<tau 2-of-3,4,0.75,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0101,"P(3,3,0.8)",4,0.75,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0101,"P(3,3,0.8) & T<tau",4,0.75,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0904,T<tau (1-of-1),2,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0904,T<tau 2-of-3,2,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0904,"P(3,3,0.8)",2,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0904,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0924,T<tau (1-of-1),3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0924,T<tau 2-of-3,3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0924,"P(3,3,0.8)",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0924,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0917,T<tau (1-of-1),5,1.0,1,0.2,3.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0917,T<tau 2-of-3,5,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0917,"P(3,3,0.8)",5,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0917,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0012,T<tau (1-of-1),2,0.0,0,0.0,,1
+second_mh,SEQ-L-INJ-W@120,scene-0012,T<tau 2-of-3,2,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0012,"P(3,3,0.8)",2,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0012,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0799,T<tau (1-of-1),6,0.3333333333333333,1,0.16666666666666666,5.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0799,T<tau 2-of-3,6,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0799,"P(3,3,0.8)",6,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0799,"P(3,3,0.8) & T<tau",6,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-1067,T<tau (1-of-1),2,0.5,1,1.0,0.0,1
+second_mh,SEQ-L-INJ-W@120,scene-1067,T<tau 2-of-3,2,0.5,1,0.5,1.0,0
+second_mh,SEQ-L-INJ-W@120,scene-1067,"P(3,3,0.8)",2,0.5,0,0.0,,1
+second_mh,SEQ-L-INJ-W@120,scene-1067,"P(3,3,0.8) & T<tau",2,0.5,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0332,T<tau (1-of-1),6,1.0,1,1.0,0.0,1
+second_mh,SEQ-L-INJ-W@120,scene-0332,T<tau 2-of-3,6,1.0,1,0.8333333333333334,1.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0332,"P(3,3,0.8)",6,1.0,1,0.6666666666666666,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0332,"P(3,3,0.8) & T<tau",6,1.0,1,0.6666666666666666,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0565,T<tau (1-of-1),3,1.0,1,0.6666666666666666,0.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0565,T<tau 2-of-3,3,1.0,1,0.6666666666666666,1.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0565,"P(3,3,0.8)",3,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0565,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0014,T<tau (1-of-1),10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0014,T<tau 2-of-3,10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0014,"P(3,3,0.8)",10,0.7,1,0.2,2.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0014,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0968,T<tau (1-of-1),10,0.2,1,0.1,3.0,0
+second_mh,SEQ-L-INJ-W@120,scene-0968,T<tau 2-of-3,10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0968,"P(3,3,0.8)",10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0968,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-1059,T<tau (1-of-1),10,1.0,1,0.1,7.0,3
+second_mh,SEQ-L-INJ-W@120,scene-1059,T<tau 2-of-3,10,1.0,0,0.0,,3
+second_mh,SEQ-L-INJ-W@120,scene-1059,"P(3,3,0.8)",10,1.0,1,0.1,7.0,2
+second_mh,SEQ-L-INJ-W@120,scene-1059,"P(3,3,0.8) & T<tau",10,1.0,1,0.1,7.0,1
+second_mh,SEQ-L-INJ-W@120,scene-0925,T<tau (1-of-1),10,0.4,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0925,T<tau 2-of-3,10,0.4,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0925,"P(3,3,0.8)",10,0.4,0,0.0,,0
+second_mh,SEQ-L-INJ-W@120,scene-0925,"P(3,3,0.8) & T<tau",10,0.4,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0273,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0273,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0273,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0273,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0015,T<tau (1-of-1),7,1.0,1,0.5714285714285714,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0015,T<tau 2-of-3,7,1.0,1,0.5714285714285714,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0015,"P(3,3,0.8)",7,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0015,"P(3,3,0.8) & T<tau",7,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0104,T<tau (1-of-1),1,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0104,T<tau 2-of-3,1,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0104,"P(3,3,0.8)",1,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0104,"P(3,3,0.8) & T<tau",1,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0553,T<tau (1-of-1),10,1.0,1,0.6,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0553,T<tau 2-of-3,10,1.0,1,0.6,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0553,"P(3,3,0.8)",10,1.0,1,0.5,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0553,"P(3,3,0.8) & T<tau",10,1.0,1,0.2,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0909,T<tau (1-of-1),2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0909,T<tau 2-of-3,2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0909,"P(3,3,0.8)",2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0909,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0018,T<tau (1-of-1),7,1.0,1,0.5714285714285714,3.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0018,T<tau 2-of-3,7,1.0,1,0.42857142857142855,4.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0018,"P(3,3,0.8)",7,1.0,1,0.2857142857142857,5.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0018,"P(3,3,0.8) & T<tau",7,1.0,1,0.2857142857142857,5.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0564,T<tau (1-of-1),10,1.0,1,0.4,6.0,2
+second_mh,SEQ-C-GHOST-W@1.0,scene-0564,T<tau 2-of-3,10,1.0,1,0.3,7.0,2
+second_mh,SEQ-C-GHOST-W@1.0,scene-0564,"P(3,3,0.8)",10,1.0,1,0.1,7.0,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-0564,"P(3,3,0.8) & T<tau",10,1.0,1,0.1,7.0,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-0771,T<tau (1-of-1),10,1.0,1,0.4,2.0,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-0771,T<tau 2-of-3,10,1.0,1,0.2,8.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0771,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0331,T<tau (1-of-1),4,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0331,T<tau 2-of-3,4,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0331,"P(3,3,0.8)",4,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0331,"P(3,3,0.8) & T<tau",4,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0798,T<tau (1-of-1),8,1.0,1,0.25,3.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0798,T<tau 2-of-3,8,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0798,"P(3,3,0.8)",8,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0798,"P(3,3,0.8) & T<tau",8,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0276,T<tau (1-of-1),6,1.0,1,0.5,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0276,T<tau 2-of-3,6,1.0,1,0.3333333333333333,4.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0276,"P(3,3,0.8)",6,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0276,"P(3,3,0.8) & T<tau",6,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0109,T<tau (1-of-1),3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0109,T<tau 2-of-3,3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0109,"P(3,3,0.8)",3,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0109,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0346,T<tau (1-of-1),8,1.0,1,0.25,5.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0346,T<tau 2-of-3,8,1.0,1,0.25,6.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0346,"P(3,3,0.8)",8,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0346,"P(3,3,0.8) & T<tau",8,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1065,T<tau (1-of-1),3,1.0,1,0.6666666666666666,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1065,T<tau 2-of-3,3,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1065,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1065,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0920,T<tau (1-of-1),3,1.0,1,1.0,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0920,T<tau 2-of-3,3,1.0,1,0.6666666666666666,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0920,"P(3,3,0.8)",3,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0920,"P(3,3,0.8) & T<tau",3,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0795,T<tau (1-of-1),3,1.0,1,0.3333333333333333,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0795,T<tau 2-of-3,3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0795,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0795,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0555,T<tau (1-of-1),6,0.5,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0555,T<tau 2-of-3,6,0.5,1,0.3333333333333333,3.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0555,"P(3,3,0.8)",6,0.5,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0555,"P(3,3,0.8) & T<tau",6,0.5,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0095,T<tau (1-of-1),10,1.0,1,0.2,4.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0095,T<tau 2-of-3,10,1.0,1,0.2,5.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0095,"P(3,3,0.8)",10,1.0,1,0.1,6.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0095,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1068,T<tau (1-of-1),5,1.0,1,0.8,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1068,T<tau 2-of-3,5,1.0,1,0.8,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1068,"P(3,3,0.8)",5,1.0,1,0.2,3.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1068,"P(3,3,0.8) & T<tau",5,1.0,1,0.2,3.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0777,T<tau (1-of-1),10,1.0,1,0.3,0.0,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-0777,T<tau 2-of-3,10,1.0,1,0.2,6.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0777,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0777,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0794,T<tau (1-of-1),10,1.0,1,0.2,2.0,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-0794,T<tau 2-of-3,10,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0794,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0794,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0107,T<tau (1-of-1),2,1.0,1,0.5,0.0,2
+second_mh,SEQ-C-GHOST-W@1.0,scene-0107,T<tau 2-of-3,2,1.0,0,0.0,,2
+second_mh,SEQ-C-GHOST-W@1.0,scene-0107,"P(3,3,0.8)",2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0107,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0632,T<tau (1-of-1),3,1.0,1,0.6666666666666666,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0632,T<tau 2-of-3,3,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0632,"P(3,3,0.8)",3,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0632,"P(3,3,0.8) & T<tau",3,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0560,T<tau (1-of-1),10,0.1,1,0.7,0.0,4
+second_mh,SEQ-C-GHOST-W@1.0,scene-0560,T<tau 2-of-3,10,0.1,1,0.8,0.0,3
+second_mh,SEQ-C-GHOST-W@1.0,scene-0560,"P(3,3,0.8)",10,0.1,1,0.7,0.0,2
+second_mh,SEQ-C-GHOST-W@1.0,scene-0560,"P(3,3,0.8) & T<tau",10,0.1,1,0.7,0.0,2
+second_mh,SEQ-C-GHOST-W@1.0,scene-0110,T<tau (1-of-1),3,1.0,1,0.6666666666666666,0.0,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-0110,T<tau 2-of-3,3,1.0,1,0.6666666666666666,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0110,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0110,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0093,T<tau (1-of-1),2,1.0,1,0.5,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0093,T<tau 2-of-3,2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0093,"P(3,3,0.8)",2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0093,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0969,T<tau (1-of-1),10,1.0,1,0.9,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0969,T<tau 2-of-3,10,1.0,1,0.8,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0969,"P(3,3,0.8)",10,1.0,1,0.6,4.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0969,"P(3,3,0.8) & T<tau",10,1.0,1,0.6,4.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0101,T<tau (1-of-1),4,1.0,1,0.25,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0101,T<tau 2-of-3,4,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0101,"P(3,3,0.8)",4,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0101,"P(3,3,0.8) & T<tau",4,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0904,T<tau (1-of-1),2,0.5,1,1.0,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0904,T<tau 2-of-3,2,0.5,1,0.5,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0904,"P(3,3,0.8)",2,0.5,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0904,"P(3,3,0.8) & T<tau",2,0.5,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0924,T<tau (1-of-1),3,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0924,T<tau 2-of-3,3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0924,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0924,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0917,T<tau (1-of-1),5,0.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0917,T<tau 2-of-3,5,0.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0917,"P(3,3,0.8)",5,0.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0917,"P(3,3,0.8) & T<tau",5,0.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0012,T<tau (1-of-1),2,0.5,0,0.0,,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-0012,T<tau 2-of-3,2,0.5,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0012,"P(3,3,0.8)",2,0.5,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0012,"P(3,3,0.8) & T<tau",2,0.5,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0799,T<tau (1-of-1),6,0.6666666666666666,1,0.3333333333333333,4.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0799,T<tau 2-of-3,6,0.6666666666666666,1,0.16666666666666666,5.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0799,"P(3,3,0.8)",6,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0799,"P(3,3,0.8) & T<tau",6,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1067,T<tau (1-of-1),2,1.0,1,1.0,0.0,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-1067,T<tau 2-of-3,2,1.0,1,0.5,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1067,"P(3,3,0.8)",2,1.0,0,0.0,,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-1067,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0332,T<tau (1-of-1),6,0.3333333333333333,1,0.16666666666666666,5.0,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-0332,T<tau 2-of-3,6,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0332,"P(3,3,0.8)",6,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0332,"P(3,3,0.8) & T<tau",6,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0565,T<tau (1-of-1),3,0.6666666666666666,1,0.3333333333333333,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0565,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0565,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0565,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0014,T<tau (1-of-1),10,1.0,1,0.3,7.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0014,T<tau 2-of-3,10,1.0,1,0.2,8.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0014,"P(3,3,0.8)",10,1.0,1,0.3,7.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0014,"P(3,3,0.8) & T<tau",10,1.0,1,0.3,7.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0968,T<tau (1-of-1),10,1.0,1,1.0,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0968,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0968,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0968,"P(3,3,0.8) & T<tau",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-1059,T<tau (1-of-1),10,0.0,0,0.0,,3
+second_mh,SEQ-C-GHOST-W@1.0,scene-1059,T<tau 2-of-3,10,0.0,0,0.0,,3
+second_mh,SEQ-C-GHOST-W@1.0,scene-1059,"P(3,3,0.8)",10,0.0,0,0.0,,2
+second_mh,SEQ-C-GHOST-W@1.0,scene-1059,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,1
+second_mh,SEQ-C-GHOST-W@1.0,scene-0925,T<tau (1-of-1),10,1.0,1,0.7,0.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0925,T<tau 2-of-3,10,1.0,1,0.8,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0925,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-C-GHOST-W@1.0,scene-0925,"P(3,3,0.8) & T<tau",10,1.0,1,0.6,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0273,T<tau (1-of-1),10,1.0,1,0.7,0.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0273,T<tau 2-of-3,10,1.0,1,0.7,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0273,"P(3,3,0.8)",10,1.0,1,0.2,6.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0273,"P(3,3,0.8) & T<tau",10,1.0,1,0.2,6.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0015,T<tau (1-of-1),10,0.6,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0015,T<tau 2-of-3,10,0.6,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0015,"P(3,3,0.8)",10,0.6,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0015,"P(3,3,0.8) & T<tau",10,0.6,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0104,T<tau (1-of-1),10,0.8,1,0.5,0.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0104,T<tau 2-of-3,10,0.8,1,0.5,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0104,"P(3,3,0.8)",10,0.8,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0104,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0553,T<tau (1-of-1),10,0.7,1,0.1,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0553,T<tau 2-of-3,10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0553,"P(3,3,0.8)",10,0.7,1,0.4,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0553,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0909,T<tau (1-of-1),10,1.0,1,1.0,0.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0909,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0909,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0909,"P(3,3,0.8) & T<tau",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0018,T<tau (1-of-1),10,0.9,1,0.2,3.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0018,T<tau 2-of-3,10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0018,"P(3,3,0.8)",10,0.9,1,0.2,3.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0018,"P(3,3,0.8) & T<tau",10,0.9,1,0.1,3.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0564,T<tau (1-of-1),10,0.9,1,0.1,9.0,2
+second_mh,SEQ-L-INJ-E@120,scene-0564,T<tau 2-of-3,10,0.9,0,0.0,,2
+second_mh,SEQ-L-INJ-E@120,scene-0564,"P(3,3,0.8)",10,0.9,0,0.0,,1
+second_mh,SEQ-L-INJ-E@120,scene-0564,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,1
+second_mh,SEQ-L-INJ-E@120,scene-0771,T<tau (1-of-1),10,1.0,1,0.6,1.0,1
+second_mh,SEQ-L-INJ-E@120,scene-0771,T<tau 2-of-3,10,1.0,1,0.5,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0771,"P(3,3,0.8)",10,1.0,1,0.4,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,1,0.4,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0331,T<tau (1-of-1),10,0.5,1,0.5,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0331,T<tau 2-of-3,10,0.5,1,0.4,3.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0331,"P(3,3,0.8)",10,0.5,1,0.2,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0331,"P(3,3,0.8) & T<tau",10,0.5,1,0.2,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0798,T<tau (1-of-1),10,0.8,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0798,T<tau 2-of-3,10,0.8,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0798,"P(3,3,0.8)",10,0.8,1,0.3,7.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0798,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0276,T<tau (1-of-1),10,0.7,1,0.1,0.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0276,T<tau 2-of-3,10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0276,"P(3,3,0.8)",10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0276,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0109,T<tau (1-of-1),10,0.7,1,0.2,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0109,T<tau 2-of-3,10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0109,"P(3,3,0.8)",10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0109,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0346,T<tau (1-of-1),10,1.0,1,0.7,0.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0346,T<tau 2-of-3,10,1.0,1,0.8,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0346,"P(3,3,0.8)",10,1.0,1,0.2,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0346,"P(3,3,0.8) & T<tau",10,1.0,1,0.2,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-1065,T<tau (1-of-1),10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-1065,T<tau 2-of-3,10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-1065,"P(3,3,0.8)",10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-1065,"P(3,3,0.8) & T<tau",10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0920,T<tau (1-of-1),10,0.3,1,0.1,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0920,T<tau 2-of-3,10,0.3,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0920,"P(3,3,0.8)",10,0.3,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0920,"P(3,3,0.8) & T<tau",10,0.3,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0795,T<tau (1-of-1),10,0.9,1,0.3,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0795,T<tau 2-of-3,10,0.9,1,0.1,6.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0795,"P(3,3,0.8)",10,0.9,1,0.3,3.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0795,"P(3,3,0.8) & T<tau",10,0.9,1,0.1,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0555,T<tau (1-of-1),10,1.0,1,0.9,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0555,T<tau 2-of-3,10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0555,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0555,"P(3,3,0.8) & T<tau",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0095,T<tau (1-of-1),10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0095,T<tau 2-of-3,10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0095,"P(3,3,0.8)",10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0095,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-1068,T<tau (1-of-1),10,0.3,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-1068,T<tau 2-of-3,10,0.3,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-1068,"P(3,3,0.8)",10,0.3,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-1068,"P(3,3,0.8) & T<tau",10,0.3,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0777,T<tau (1-of-1),10,0.1,1,0.4,0.0,1
+second_mh,SEQ-L-INJ-E@120,scene-0777,T<tau 2-of-3,10,0.1,1,0.4,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0777,"P(3,3,0.8)",10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0777,"P(3,3,0.8) & T<tau",10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0794,T<tau (1-of-1),10,0.0,1,0.1,2.0,1
+second_mh,SEQ-L-INJ-E@120,scene-0794,T<tau 2-of-3,10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0794,"P(3,3,0.8)",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0794,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0107,T<tau (1-of-1),10,0.0,0,0.0,,2
+second_mh,SEQ-L-INJ-E@120,scene-0107,T<tau 2-of-3,10,0.0,0,0.0,,2
+second_mh,SEQ-L-INJ-E@120,scene-0107,"P(3,3,0.8)",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0107,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0632,T<tau (1-of-1),10,0.9,1,0.2,5.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0632,T<tau 2-of-3,10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0632,"P(3,3,0.8)",10,0.9,1,0.4,3.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0632,"P(3,3,0.8) & T<tau",10,0.9,1,0.1,9.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0560,T<tau (1-of-1),10,1.0,1,1.0,0.0,4
+second_mh,SEQ-L-INJ-E@120,scene-0560,T<tau 2-of-3,10,1.0,1,1.0,0.0,3
+second_mh,SEQ-L-INJ-E@120,scene-0560,"P(3,3,0.8)",10,1.0,1,1.0,0.0,2
+second_mh,SEQ-L-INJ-E@120,scene-0560,"P(3,3,0.8) & T<tau",10,1.0,1,1.0,0.0,2
+second_mh,SEQ-L-INJ-E@120,scene-0110,T<tau (1-of-1),10,0.0,1,0.2,1.0,1
+second_mh,SEQ-L-INJ-E@120,scene-0110,T<tau 2-of-3,10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0110,"P(3,3,0.8)",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0110,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0093,T<tau (1-of-1),10,1.0,1,0.5,0.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0093,T<tau 2-of-3,10,1.0,1,0.4,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0093,"P(3,3,0.8)",10,1.0,1,0.1,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0093,"P(3,3,0.8) & T<tau",10,1.0,1,0.1,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0969,T<tau (1-of-1),10,0.9,1,0.1,6.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0969,T<tau 2-of-3,10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0969,"P(3,3,0.8)",10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0969,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0101,T<tau (1-of-1),10,0.6,1,0.1,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0101,T<tau 2-of-3,10,0.6,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0101,"P(3,3,0.8)",10,0.6,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0101,"P(3,3,0.8) & T<tau",10,0.6,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0904,T<tau (1-of-1),10,0.1,1,0.1,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0904,T<tau 2-of-3,10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0904,"P(3,3,0.8)",10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0904,"P(3,3,0.8) & T<tau",10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0924,T<tau (1-of-1),10,0.5,1,0.5,3.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0924,T<tau 2-of-3,10,0.5,1,0.5,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0924,"P(3,3,0.8)",10,0.5,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0924,"P(3,3,0.8) & T<tau",10,0.5,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0917,T<tau (1-of-1),10,0.9,1,0.4,3.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0917,T<tau 2-of-3,10,0.9,1,0.3,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0917,"P(3,3,0.8)",10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0917,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0012,T<tau (1-of-1),10,0.0,0,0.0,,1
+second_mh,SEQ-L-INJ-E@120,scene-0012,T<tau 2-of-3,10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0012,"P(3,3,0.8)",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0012,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0799,T<tau (1-of-1),10,0.2,1,0.1,5.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0799,T<tau 2-of-3,10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0799,"P(3,3,0.8)",10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0799,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-1067,T<tau (1-of-1),10,0.5,1,0.3,0.0,1
+second_mh,SEQ-L-INJ-E@120,scene-1067,T<tau 2-of-3,10,0.5,1,0.3,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-1067,"P(3,3,0.8)",10,0.5,1,0.1,2.0,1
+second_mh,SEQ-L-INJ-E@120,scene-1067,"P(3,3,0.8) & T<tau",10,0.5,1,0.1,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0332,T<tau (1-of-1),10,1.0,1,0.7,0.0,1
+second_mh,SEQ-L-INJ-E@120,scene-0332,T<tau 2-of-3,10,1.0,1,0.6,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0332,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0332,"P(3,3,0.8) & T<tau",10,1.0,1,0.5,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0565,T<tau (1-of-1),10,1.0,1,1.0,0.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0565,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0565,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0565,"P(3,3,0.8) & T<tau",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0014,T<tau (1-of-1),10,0.9,1,0.2,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0014,T<tau 2-of-3,10,0.9,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0014,"P(3,3,0.8)",10,0.9,1,0.6,4.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0014,"P(3,3,0.8) & T<tau",10,0.9,1,0.1,7.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0968,T<tau (1-of-1),10,0.1,1,0.1,3.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0968,T<tau 2-of-3,10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0968,"P(3,3,0.8)",10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0968,"P(3,3,0.8) & T<tau",10,0.1,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-1059,T<tau (1-of-1),10,1.0,0,0.0,,3
+second_mh,SEQ-L-INJ-E@120,scene-1059,T<tau 2-of-3,10,1.0,0,0.0,,3
+second_mh,SEQ-L-INJ-E@120,scene-1059,"P(3,3,0.8)",10,1.0,1,0.1,8.0,2
+second_mh,SEQ-L-INJ-E@120,scene-1059,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,1
+second_mh,SEQ-L-INJ-E@120,scene-0925,T<tau (1-of-1),10,0.7,1,0.1,2.0,0
+second_mh,SEQ-L-INJ-E@120,scene-0925,T<tau 2-of-3,10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0925,"P(3,3,0.8)",10,0.7,0,0.0,,0
+second_mh,SEQ-L-INJ-E@120,scene-0925,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0015,T<tau (1-of-1),10,1.0,1,0.9,0.0,0
+second_mh,SEQ-L-REM@1.0,scene-0015,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+second_mh,SEQ-L-REM@1.0,scene-0015,"P(3,3,0.8)",10,1.0,1,0.2,6.0,0
+second_mh,SEQ-L-REM@1.0,scene-0015,"P(3,3,0.8) & T<tau",10,1.0,1,0.1,7.0,0
+second_mh,SEQ-L-REM@1.0,scene-0553,T<tau (1-of-1),5,1.0,1,0.8,0.0,0
+second_mh,SEQ-L-REM@1.0,scene-0553,T<tau 2-of-3,5,1.0,1,0.6,2.0,0
+second_mh,SEQ-L-REM@1.0,scene-0553,"P(3,3,0.8)",5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0553,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0018,T<tau (1-of-1),7,1.0,1,0.5714285714285714,3.0,0
+second_mh,SEQ-L-REM@1.0,scene-0018,T<tau 2-of-3,7,1.0,1,0.42857142857142855,4.0,0
+second_mh,SEQ-L-REM@1.0,scene-0018,"P(3,3,0.8)",7,1.0,1,0.42857142857142855,4.0,0
+second_mh,SEQ-L-REM@1.0,scene-0018,"P(3,3,0.8) & T<tau",7,1.0,1,0.42857142857142855,4.0,0
+second_mh,SEQ-L-REM@1.0,scene-0564,T<tau (1-of-1),10,1.0,1,0.2,8.0,2
+second_mh,SEQ-L-REM@1.0,scene-0564,T<tau 2-of-3,10,1.0,1,0.1,9.0,2
+second_mh,SEQ-L-REM@1.0,scene-0564,"P(3,3,0.8)",10,1.0,1,0.8,2.0,1
+second_mh,SEQ-L-REM@1.0,scene-0564,"P(3,3,0.8) & T<tau",10,1.0,1,0.2,8.0,1
+second_mh,SEQ-L-REM@1.0,scene-0798,T<tau (1-of-1),10,1.0,1,0.1,1.0,0
+second_mh,SEQ-L-REM@1.0,scene-0798,T<tau 2-of-3,10,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0798,"P(3,3,0.8)",10,1.0,1,0.3,2.0,0
+second_mh,SEQ-L-REM@1.0,scene-0798,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0109,T<tau (1-of-1),5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0109,T<tau 2-of-3,5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0109,"P(3,3,0.8)",5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0109,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0795,T<tau (1-of-1),5,1.0,1,0.6,1.0,0
+second_mh,SEQ-L-REM@1.0,scene-0795,T<tau 2-of-3,5,1.0,1,0.6,2.0,0
+second_mh,SEQ-L-REM@1.0,scene-0795,"P(3,3,0.8)",5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0795,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0095,T<tau (1-of-1),10,1.0,1,1.0,0.0,0
+second_mh,SEQ-L-REM@1.0,scene-0095,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+second_mh,SEQ-L-REM@1.0,scene-0095,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-REM@1.0,scene-0095,"P(3,3,0.8) & T<tau",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-REM@1.0,scene-1068,T<tau (1-of-1),10,1.0,1,0.2,3.0,0
+second_mh,SEQ-L-REM@1.0,scene-1068,T<tau 2-of-3,10,1.0,1,0.2,4.0,0
+second_mh,SEQ-L-REM@1.0,scene-1068,"P(3,3,0.8)",10,1.0,1,0.3,3.0,0
+second_mh,SEQ-L-REM@1.0,scene-1068,"P(3,3,0.8) & T<tau",10,1.0,1,0.2,3.0,0
+second_mh,SEQ-L-REM@1.0,scene-0794,T<tau (1-of-1),10,1.0,1,0.9,1.0,1
+second_mh,SEQ-L-REM@1.0,scene-0794,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+second_mh,SEQ-L-REM@1.0,scene-0794,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-REM@1.0,scene-0794,"P(3,3,0.8) & T<tau",10,1.0,1,0.8,2.0,0
+second_mh,SEQ-L-REM@1.0,scene-0107,T<tau (1-of-1),7,1.0,1,0.8571428571428571,0.0,2
+second_mh,SEQ-L-REM@1.0,scene-0107,T<tau 2-of-3,7,1.0,1,0.8571428571428571,1.0,2
+second_mh,SEQ-L-REM@1.0,scene-0107,"P(3,3,0.8)",7,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0107,"P(3,3,0.8) & T<tau",7,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0969,T<tau (1-of-1),5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0969,T<tau 2-of-3,5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0969,"P(3,3,0.8)",5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0969,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0799,T<tau (1-of-1),10,1.0,1,0.1,5.0,0
+second_mh,SEQ-L-REM@1.0,scene-0799,T<tau 2-of-3,10,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0799,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0799,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-1067,T<tau (1-of-1),10,1.0,1,0.7,0.0,1
+second_mh,SEQ-L-REM@1.0,scene-1067,T<tau 2-of-3,10,1.0,1,0.6,1.0,0
+second_mh,SEQ-L-REM@1.0,scene-1067,"P(3,3,0.8)",10,1.0,1,0.5,2.0,1
+second_mh,SEQ-L-REM@1.0,scene-1067,"P(3,3,0.8) & T<tau",10,1.0,1,0.4,2.0,0
+second_mh,SEQ-L-REM@1.0,scene-0565,T<tau (1-of-1),10,1.0,1,1.0,0.0,0
+second_mh,SEQ-L-REM@1.0,scene-0565,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+second_mh,SEQ-L-REM@1.0,scene-0565,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0565,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-L-REM@1.0,scene-0014,T<tau (1-of-1),10,1.0,1,0.6,3.0,0
+second_mh,SEQ-L-REM@1.0,scene-0014,T<tau 2-of-3,10,1.0,1,0.6,4.0,0
+second_mh,SEQ-L-REM@1.0,scene-0014,"P(3,3,0.8)",10,1.0,1,0.7,2.0,0
+second_mh,SEQ-L-REM@1.0,scene-0014,"P(3,3,0.8) & T<tau",10,1.0,1,0.5,3.0,0
+second_mh,SEQ-L-REM@1.0,scene-0925,T<tau (1-of-1),8,1.0,1,0.75,0.0,0
+second_mh,SEQ-L-REM@1.0,scene-0925,T<tau 2-of-3,8,1.0,1,0.75,1.0,0
+second_mh,SEQ-L-REM@1.0,scene-0925,"P(3,3,0.8)",8,1.0,1,0.375,4.0,0
+second_mh,SEQ-L-REM@1.0,scene-0925,"P(3,3,0.8) & T<tau",8,1.0,1,0.25,4.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0273,T<tau (1-of-1),3,0.6666666666666666,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0273,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0273,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0273,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0015,T<tau (1-of-1),7,0.8571428571428571,1,0.14285714285714285,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0015,T<tau 2-of-3,7,0.8571428571428571,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0015,"P(3,3,0.8)",7,0.8571428571428571,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0015,"P(3,3,0.8) & T<tau",7,0.8571428571428571,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0104,T<tau (1-of-1),1,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0104,T<tau 2-of-3,1,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0104,"P(3,3,0.8)",1,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0104,"P(3,3,0.8) & T<tau",1,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0553,T<tau (1-of-1),10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0553,T<tau 2-of-3,10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0553,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0553,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0909,T<tau (1-of-1),2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0909,T<tau 2-of-3,2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0909,"P(3,3,0.8)",2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0909,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0018,T<tau (1-of-1),7,0.8571428571428571,1,0.14285714285714285,4.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0018,T<tau 2-of-3,7,0.8571428571428571,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0018,"P(3,3,0.8)",7,0.8571428571428571,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0018,"P(3,3,0.8) & T<tau",7,0.8571428571428571,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0564,T<tau (1-of-1),10,0.4,1,0.4,6.0,2
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0564,T<tau 2-of-3,10,0.4,1,0.3,7.0,2
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0564,"P(3,3,0.8)",10,0.4,1,0.1,7.0,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0564,"P(3,3,0.8) & T<tau",10,0.4,1,0.1,7.0,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0771,T<tau (1-of-1),10,1.0,1,0.5,2.0,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0771,T<tau 2-of-3,10,1.0,1,0.6,4.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0771,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0331,T<tau (1-of-1),4,0.5,1,0.5,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0331,T<tau 2-of-3,4,0.5,1,0.5,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0331,"P(3,3,0.8)",4,0.5,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0331,"P(3,3,0.8) & T<tau",4,0.5,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0798,T<tau (1-of-1),8,0.875,1,0.125,7.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0798,T<tau 2-of-3,8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0798,"P(3,3,0.8)",8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0798,"P(3,3,0.8) & T<tau",8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0276,T<tau (1-of-1),6,1.0,1,0.5,0.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0276,T<tau 2-of-3,6,1.0,1,0.3333333333333333,4.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0276,"P(3,3,0.8)",6,1.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0276,"P(3,3,0.8) & T<tau",6,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0109,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0109,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0109,"P(3,3,0.8)",3,0.6666666666666666,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0109,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0346,T<tau (1-of-1),8,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0346,T<tau 2-of-3,8,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0346,"P(3,3,0.8)",8,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0346,"P(3,3,0.8) & T<tau",8,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1065,T<tau (1-of-1),3,1.0,1,0.3333333333333333,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1065,T<tau 2-of-3,3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1065,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1065,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0920,T<tau (1-of-1),3,0.0,1,1.0,0.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0920,T<tau 2-of-3,3,0.0,1,0.6666666666666666,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0920,"P(3,3,0.8)",3,0.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0920,"P(3,3,0.8) & T<tau",3,0.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0795,T<tau (1-of-1),3,1.0,1,0.3333333333333333,0.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0795,T<tau 2-of-3,3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0795,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0795,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0555,T<tau (1-of-1),6,0.5,1,0.6666666666666666,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0555,T<tau 2-of-3,6,0.5,1,0.5,3.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0555,"P(3,3,0.8)",6,0.5,1,0.16666666666666666,5.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0555,"P(3,3,0.8) & T<tau",6,0.5,1,0.16666666666666666,5.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0095,T<tau (1-of-1),10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0095,T<tau 2-of-3,10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0095,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0095,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1068,T<tau (1-of-1),5,0.8,1,0.8,0.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1068,T<tau 2-of-3,5,0.8,1,0.8,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1068,"P(3,3,0.8)",5,0.8,1,0.2,3.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1068,"P(3,3,0.8) & T<tau",5,0.8,1,0.2,3.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0777,T<tau (1-of-1),10,0.7,1,0.2,0.0,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0777,T<tau 2-of-3,10,0.7,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0777,"P(3,3,0.8)",10,0.7,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0777,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0794,T<tau (1-of-1),10,0.0,1,0.2,2.0,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0794,T<tau 2-of-3,10,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0794,"P(3,3,0.8)",10,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0794,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0107,T<tau (1-of-1),2,0.0,1,0.5,0.0,2
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0107,T<tau 2-of-3,2,0.0,0,0.0,,2
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0107,"P(3,3,0.8)",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0107,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0632,T<tau (1-of-1),3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0632,T<tau 2-of-3,3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0632,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0632,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0560,T<tau (1-of-1),10,0.1,1,0.9,0.0,4
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0560,T<tau 2-of-3,10,0.1,1,1.0,0.0,3
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0560,"P(3,3,0.8)",10,0.1,1,0.7,0.0,2
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0560,"P(3,3,0.8) & T<tau",10,0.1,1,0.7,0.0,2
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0110,T<tau (1-of-1),3,0.0,1,0.6666666666666666,0.0,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0110,T<tau 2-of-3,3,0.0,1,0.6666666666666666,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0110,"P(3,3,0.8)",3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0110,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0093,T<tau (1-of-1),2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0093,T<tau 2-of-3,2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0093,"P(3,3,0.8)",2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0093,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0969,T<tau (1-of-1),10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0969,T<tau 2-of-3,10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0969,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0969,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0101,T<tau (1-of-1),4,0.75,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0101,T<tau 2-of-3,4,0.75,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0101,"P(3,3,0.8)",4,0.75,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0101,"P(3,3,0.8) & T<tau",4,0.75,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0904,T<tau (1-of-1),2,0.0,1,1.0,0.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0904,T<tau 2-of-3,2,0.0,1,0.5,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0904,"P(3,3,0.8)",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0904,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0924,T<tau (1-of-1),3,0.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0924,T<tau 2-of-3,3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0924,"P(3,3,0.8)",3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0924,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0917,T<tau (1-of-1),5,0.0,1,0.4,0.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0917,T<tau 2-of-3,5,0.0,1,0.4,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0917,"P(3,3,0.8)",5,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0917,"P(3,3,0.8) & T<tau",5,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0012,T<tau (1-of-1),2,0.0,0,0.0,,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0012,T<tau 2-of-3,2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0012,"P(3,3,0.8)",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0012,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0799,T<tau (1-of-1),6,0.3333333333333333,1,0.3333333333333333,4.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0799,T<tau 2-of-3,6,0.3333333333333333,1,0.16666666666666666,5.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0799,"P(3,3,0.8)",6,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0799,"P(3,3,0.8) & T<tau",6,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1067,T<tau (1-of-1),2,1.0,1,1.0,0.0,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1067,T<tau 2-of-3,2,1.0,1,0.5,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1067,"P(3,3,0.8)",2,1.0,0,0.0,,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1067,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0332,T<tau (1-of-1),6,0.3333333333333333,1,0.6666666666666666,1.0,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0332,T<tau 2-of-3,6,0.3333333333333333,1,0.6666666666666666,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0332,"P(3,3,0.8)",6,0.3333333333333333,1,0.16666666666666666,3.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0332,"P(3,3,0.8) & T<tau",6,0.3333333333333333,1,0.16666666666666666,3.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0565,T<tau (1-of-1),3,0.6666666666666666,1,0.3333333333333333,0.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0565,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0565,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0565,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0014,T<tau (1-of-1),10,0.8,1,0.2,7.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0014,T<tau 2-of-3,10,0.8,1,0.1,9.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0014,"P(3,3,0.8)",10,0.8,1,0.3,7.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0014,"P(3,3,0.8) & T<tau",10,0.8,1,0.2,7.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0968,T<tau (1-of-1),10,0.2,1,1.0,0.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0968,T<tau 2-of-3,10,0.2,1,0.9,1.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0968,"P(3,3,0.8)",10,0.2,1,0.8,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0968,"P(3,3,0.8) & T<tau",10,0.2,1,0.8,2.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1059,T<tau (1-of-1),10,0.0,1,0.5,0.0,3
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1059,T<tau 2-of-3,10,0.0,1,0.7,0.0,3
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1059,"P(3,3,0.8)",10,0.0,1,0.1,7.0,2
+second_mh,SEQ-CO-GHOST-W@1.0,scene-1059,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,1
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0925,T<tau (1-of-1),10,0.9,1,0.1,3.0,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0925,T<tau 2-of-3,10,0.9,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0925,"P(3,3,0.8)",10,0.9,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@1.0,scene-0925,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0273,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0273,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0273,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0273,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0015,T<tau (1-of-1),7,0.7142857142857143,1,0.14285714285714285,1.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0015,T<tau 2-of-3,7,0.7142857142857143,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0015,"P(3,3,0.8)",7,0.7142857142857143,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0015,"P(3,3,0.8) & T<tau",7,0.7142857142857143,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0104,T<tau (1-of-1),1,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0104,T<tau 2-of-3,1,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0104,"P(3,3,0.8)",1,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0104,"P(3,3,0.8) & T<tau",1,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0553,T<tau (1-of-1),10,1.0,1,0.1,6.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0553,T<tau 2-of-3,10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0553,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0553,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0909,T<tau (1-of-1),2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0909,T<tau 2-of-3,2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0909,"P(3,3,0.8)",2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0909,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0018,T<tau (1-of-1),7,0.8571428571428571,1,0.14285714285714285,3.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0018,T<tau 2-of-3,7,0.8571428571428571,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0018,"P(3,3,0.8)",7,0.8571428571428571,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0018,"P(3,3,0.8) & T<tau",7,0.8571428571428571,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0564,T<tau (1-of-1),10,0.2,1,0.4,6.0,2
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0564,T<tau 2-of-3,10,0.2,1,0.3,7.0,2
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0564,"P(3,3,0.8)",10,0.2,1,0.1,7.0,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0564,"P(3,3,0.8) & T<tau",10,0.2,1,0.1,7.0,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0771,T<tau (1-of-1),10,1.0,1,0.2,2.0,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0771,T<tau 2-of-3,10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0771,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0331,T<tau (1-of-1),4,1.0,1,0.5,0.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0331,T<tau 2-of-3,4,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0331,"P(3,3,0.8)",4,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0331,"P(3,3,0.8) & T<tau",4,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0798,T<tau (1-of-1),8,0.875,1,0.125,7.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0798,T<tau 2-of-3,8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0798,"P(3,3,0.8)",8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0798,"P(3,3,0.8) & T<tau",8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0276,T<tau (1-of-1),6,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0276,T<tau 2-of-3,6,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0276,"P(3,3,0.8)",6,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0276,"P(3,3,0.8) & T<tau",6,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0109,T<tau (1-of-1),3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0109,T<tau 2-of-3,3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0109,"P(3,3,0.8)",3,0.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0109,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0346,T<tau (1-of-1),8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0346,T<tau 2-of-3,8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0346,"P(3,3,0.8)",8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0346,"P(3,3,0.8) & T<tau",8,0.875,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1065,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1065,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1065,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1065,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0920,T<tau (1-of-1),3,0.0,1,1.0,0.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0920,T<tau 2-of-3,3,0.0,1,0.6666666666666666,1.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0920,"P(3,3,0.8)",3,0.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0920,"P(3,3,0.8) & T<tau",3,0.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0795,T<tau (1-of-1),3,0.3333333333333333,1,0.3333333333333333,1.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0795,T<tau 2-of-3,3,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0795,"P(3,3,0.8)",3,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0795,"P(3,3,0.8) & T<tau",3,0.3333333333333333,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0555,T<tau (1-of-1),6,0.5,1,0.6666666666666666,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0555,T<tau 2-of-3,6,0.5,1,0.5,3.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0555,"P(3,3,0.8)",6,0.5,1,0.16666666666666666,5.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0555,"P(3,3,0.8) & T<tau",6,0.5,1,0.16666666666666666,5.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0095,T<tau (1-of-1),10,0.5,1,0.2,3.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0095,T<tau 2-of-3,10,0.5,1,0.2,4.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0095,"P(3,3,0.8)",10,0.5,1,0.1,4.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0095,"P(3,3,0.8) & T<tau",10,0.5,1,0.1,4.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1068,T<tau (1-of-1),5,0.8,1,0.4,0.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1068,T<tau 2-of-3,5,0.8,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1068,"P(3,3,0.8)",5,0.8,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1068,"P(3,3,0.8) & T<tau",5,0.8,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0777,T<tau (1-of-1),10,0.5,1,0.2,5.0,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0777,T<tau 2-of-3,10,0.5,1,0.2,6.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0777,"P(3,3,0.8)",10,0.5,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0777,"P(3,3,0.8) & T<tau",10,0.5,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0794,T<tau (1-of-1),10,0.0,1,0.2,2.0,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0794,T<tau 2-of-3,10,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0794,"P(3,3,0.8)",10,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0794,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0107,T<tau (1-of-1),2,0.0,1,0.5,0.0,2
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0107,T<tau 2-of-3,2,0.0,0,0.0,,2
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0107,"P(3,3,0.8)",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0107,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0632,T<tau (1-of-1),3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0632,T<tau 2-of-3,3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0632,"P(3,3,0.8)",3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0632,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0560,T<tau (1-of-1),10,0.1,1,1.0,0.0,4
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0560,T<tau 2-of-3,10,0.1,1,1.0,0.0,3
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0560,"P(3,3,0.8)",10,0.1,1,1.0,0.0,2
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0560,"P(3,3,0.8) & T<tau",10,0.1,1,1.0,0.0,2
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0110,T<tau (1-of-1),3,0.0,1,0.6666666666666666,0.0,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0110,T<tau 2-of-3,3,0.0,1,0.6666666666666666,1.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0110,"P(3,3,0.8)",3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0110,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0093,T<tau (1-of-1),2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0093,T<tau 2-of-3,2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0093,"P(3,3,0.8)",2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0093,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0969,T<tau (1-of-1),10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0969,T<tau 2-of-3,10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0969,"P(3,3,0.8)",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0969,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0101,T<tau (1-of-1),4,0.75,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0101,T<tau 2-of-3,4,0.75,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0101,"P(3,3,0.8)",4,0.75,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0101,"P(3,3,0.8) & T<tau",4,0.75,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0904,T<tau (1-of-1),2,0.0,1,1.0,0.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0904,T<tau 2-of-3,2,0.0,1,0.5,1.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0904,"P(3,3,0.8)",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0904,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0924,T<tau (1-of-1),3,0.0,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0924,T<tau 2-of-3,3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0924,"P(3,3,0.8)",3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0924,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0917,T<tau (1-of-1),5,0.0,1,0.6,1.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0917,T<tau 2-of-3,5,0.0,1,0.6,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0917,"P(3,3,0.8)",5,0.0,1,0.2,3.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0917,"P(3,3,0.8) & T<tau",5,0.0,1,0.2,3.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0012,T<tau (1-of-1),2,0.0,0,0.0,,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0012,T<tau 2-of-3,2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0012,"P(3,3,0.8)",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0012,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0799,T<tau (1-of-1),6,0.6666666666666666,1,0.3333333333333333,4.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0799,T<tau 2-of-3,6,0.6666666666666666,1,0.16666666666666666,5.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0799,"P(3,3,0.8)",6,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0799,"P(3,3,0.8) & T<tau",6,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1067,T<tau (1-of-1),2,0.5,1,1.0,0.0,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1067,T<tau 2-of-3,2,0.5,1,0.5,1.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1067,"P(3,3,0.8)",2,0.5,0,0.0,,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1067,"P(3,3,0.8) & T<tau",2,0.5,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0332,T<tau (1-of-1),6,0.3333333333333333,1,0.6666666666666666,1.0,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0332,T<tau 2-of-3,6,0.3333333333333333,1,0.6666666666666666,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0332,"P(3,3,0.8)",6,0.3333333333333333,1,0.16666666666666666,3.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0332,"P(3,3,0.8) & T<tau",6,0.3333333333333333,1,0.16666666666666666,3.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0565,T<tau (1-of-1),3,0.6666666666666666,1,0.6666666666666666,0.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0565,T<tau 2-of-3,3,0.6666666666666666,1,0.3333333333333333,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0565,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0565,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0014,T<tau (1-of-1),10,0.7,1,0.3,7.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0014,T<tau 2-of-3,10,0.7,1,0.2,8.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0014,"P(3,3,0.8)",10,0.7,1,0.3,7.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0014,"P(3,3,0.8) & T<tau",10,0.7,1,0.3,7.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0968,T<tau (1-of-1),10,0.2,1,1.0,0.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0968,T<tau 2-of-3,10,0.2,1,0.9,1.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0968,"P(3,3,0.8)",10,0.2,1,0.8,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0968,"P(3,3,0.8) & T<tau",10,0.2,1,0.8,2.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1059,T<tau (1-of-1),10,0.0,0,0.0,,3
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1059,T<tau 2-of-3,10,0.0,0,0.0,,3
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1059,"P(3,3,0.8)",10,0.0,1,0.1,8.0,2
+second_mh,SEQ-CO-GHOST-W@0.5,scene-1059,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,1
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0925,T<tau (1-of-1),10,0.9,1,0.1,3.0,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0925,T<tau 2-of-3,10,0.9,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0925,"P(3,3,0.8)",10,0.9,0,0.0,,0
+second_mh,SEQ-CO-GHOST-W@0.5,scene-0925,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0273,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0273,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0273,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0273,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0015,T<tau (1-of-1),7,0.7142857142857143,1,0.14285714285714285,4.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0015,T<tau 2-of-3,7,0.7142857142857143,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0015,"P(3,3,0.8)",7,0.7142857142857143,1,0.14285714285714285,6.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0015,"P(3,3,0.8) & T<tau",7,0.7142857142857143,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0104,T<tau (1-of-1),1,0.0,1,1.0,0.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0104,T<tau 2-of-3,1,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0104,"P(3,3,0.8)",1,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0104,"P(3,3,0.8) & T<tau",1,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0553,T<tau (1-of-1),10,0.8,1,0.2,0.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0553,T<tau 2-of-3,10,0.8,1,0.2,1.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0553,"P(3,3,0.8)",10,0.8,1,0.4,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0553,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0909,T<tau (1-of-1),2,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0909,T<tau 2-of-3,2,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0909,"P(3,3,0.8)",2,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0909,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0018,T<tau (1-of-1),7,0.8571428571428571,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0018,T<tau 2-of-3,7,0.8571428571428571,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0018,"P(3,3,0.8)",7,0.8571428571428571,0,0.0,,1
+pp_mh,SEQ-L-INJ-W@120,scene-0018,"P(3,3,0.8) & T<tau",7,0.8571428571428571,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0564,T<tau (1-of-1),10,0.8,0,0.0,,2
+pp_mh,SEQ-L-INJ-W@120,scene-0564,T<tau 2-of-3,10,0.8,0,0.0,,2
+pp_mh,SEQ-L-INJ-W@120,scene-0564,"P(3,3,0.8)",10,0.8,1,0.1,5.0,1
+pp_mh,SEQ-L-INJ-W@120,scene-0564,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,1
+pp_mh,SEQ-L-INJ-W@120,scene-0771,T<tau (1-of-1),10,1.0,1,0.3,0.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0771,T<tau 2-of-3,10,1.0,1,0.1,8.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0771,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0331,T<tau (1-of-1),4,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0331,T<tau 2-of-3,4,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0331,"P(3,3,0.8)",4,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0331,"P(3,3,0.8) & T<tau",4,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0798,T<tau (1-of-1),8,0.75,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0798,T<tau 2-of-3,8,0.75,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0798,"P(3,3,0.8)",8,0.75,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0798,"P(3,3,0.8) & T<tau",8,0.75,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0276,T<tau (1-of-1),6,0.6666666666666666,1,0.16666666666666666,0.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0276,T<tau 2-of-3,6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0276,"P(3,3,0.8)",6,0.6666666666666666,1,0.16666666666666666,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0276,"P(3,3,0.8) & T<tau",6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0109,T<tau (1-of-1),3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0109,T<tau 2-of-3,3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0109,"P(3,3,0.8)",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0109,"P(3,3,0.8) & T<tau",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0346,T<tau (1-of-1),8,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0346,T<tau 2-of-3,8,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0346,"P(3,3,0.8)",8,0.5,1,0.125,4.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0346,"P(3,3,0.8) & T<tau",8,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1065,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1065,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1065,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1065,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0920,T<tau (1-of-1),3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0920,T<tau 2-of-3,3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0920,"P(3,3,0.8)",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0920,"P(3,3,0.8) & T<tau",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0795,T<tau (1-of-1),3,0.6666666666666666,1,0.3333333333333333,1.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0795,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0795,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0795,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0555,T<tau (1-of-1),6,1.0,1,1.0,0.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0555,T<tau 2-of-3,6,1.0,1,0.8333333333333334,1.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0555,"P(3,3,0.8)",6,1.0,1,0.6666666666666666,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0555,"P(3,3,0.8) & T<tau",6,1.0,1,0.6666666666666666,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0095,T<tau (1-of-1),10,0.6,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0095,T<tau 2-of-3,10,0.6,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0095,"P(3,3,0.8)",10,0.6,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0095,"P(3,3,0.8) & T<tau",10,0.6,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1068,T<tau (1-of-1),5,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1068,T<tau 2-of-3,5,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1068,"P(3,3,0.8)",5,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1068,"P(3,3,0.8) & T<tau",5,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0777,T<tau (1-of-1),10,1.0,1,0.6,0.0,1
+pp_mh,SEQ-L-INJ-W@120,scene-0777,T<tau 2-of-3,10,1.0,1,0.7,1.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0777,"P(3,3,0.8)",10,1.0,1,0.1,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0777,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0794,T<tau (1-of-1),10,0.1,0,0.0,,1
+pp_mh,SEQ-L-INJ-W@120,scene-0794,T<tau 2-of-3,10,0.1,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0794,"P(3,3,0.8)",10,0.1,1,0.2,4.0,2
+pp_mh,SEQ-L-INJ-W@120,scene-0794,"P(3,3,0.8) & T<tau",10,0.1,0,0.0,,1
+pp_mh,SEQ-L-INJ-W@120,scene-0107,T<tau (1-of-1),2,0.0,0,0.0,,3
+pp_mh,SEQ-L-INJ-W@120,scene-0107,T<tau 2-of-3,2,0.0,0,0.0,,3
+pp_mh,SEQ-L-INJ-W@120,scene-0107,"P(3,3,0.8)",2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0107,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0632,T<tau (1-of-1),3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0632,T<tau 2-of-3,3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0632,"P(3,3,0.8)",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0632,"P(3,3,0.8) & T<tau",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0560,T<tau (1-of-1),10,1.0,1,0.7,0.0,3
+pp_mh,SEQ-L-INJ-W@120,scene-0560,T<tau 2-of-3,10,1.0,1,0.9,0.0,3
+pp_mh,SEQ-L-INJ-W@120,scene-0560,"P(3,3,0.8)",10,1.0,1,0.7,0.0,2
+pp_mh,SEQ-L-INJ-W@120,scene-0560,"P(3,3,0.8) & T<tau",10,1.0,1,0.6,0.0,1
+pp_mh,SEQ-L-INJ-W@120,scene-0110,T<tau (1-of-1),3,0.0,0,0.0,,1
+pp_mh,SEQ-L-INJ-W@120,scene-0110,T<tau 2-of-3,3,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0110,"P(3,3,0.8)",3,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0110,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0093,T<tau (1-of-1),2,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0093,T<tau 2-of-3,2,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0093,"P(3,3,0.8)",2,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0093,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0969,T<tau (1-of-1),10,0.8,0,0.0,,1
+pp_mh,SEQ-L-INJ-W@120,scene-0969,T<tau 2-of-3,10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0969,"P(3,3,0.8)",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0969,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0101,T<tau (1-of-1),4,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0101,T<tau 2-of-3,4,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0101,"P(3,3,0.8)",4,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0101,"P(3,3,0.8) & T<tau",4,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0904,T<tau (1-of-1),2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0904,T<tau 2-of-3,2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0904,"P(3,3,0.8)",2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0904,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0924,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0924,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0924,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0924,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0917,T<tau (1-of-1),5,0.8,1,0.6,0.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0917,T<tau 2-of-3,5,0.8,1,0.6,1.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0917,"P(3,3,0.8)",5,0.8,1,0.2,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0917,"P(3,3,0.8) & T<tau",5,0.8,1,0.2,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0012,T<tau (1-of-1),2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0012,T<tau 2-of-3,2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0012,"P(3,3,0.8)",2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0012,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0799,T<tau (1-of-1),6,0.6666666666666666,1,0.16666666666666666,5.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0799,T<tau 2-of-3,6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0799,"P(3,3,0.8)",6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0799,"P(3,3,0.8) & T<tau",6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1067,T<tau (1-of-1),2,0.5,1,1.0,0.0,1
+pp_mh,SEQ-L-INJ-W@120,scene-1067,T<tau 2-of-3,2,0.5,1,0.5,1.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-1067,"P(3,3,0.8)",2,0.5,0,0.0,,1
+pp_mh,SEQ-L-INJ-W@120,scene-1067,"P(3,3,0.8) & T<tau",2,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0332,T<tau (1-of-1),6,1.0,1,0.8333333333333334,0.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0332,T<tau 2-of-3,6,1.0,1,0.8333333333333334,1.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0332,"P(3,3,0.8)",6,1.0,1,0.5,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0332,"P(3,3,0.8) & T<tau",6,1.0,1,0.5,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0565,T<tau (1-of-1),3,1.0,1,1.0,0.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0565,T<tau 2-of-3,3,1.0,1,0.6666666666666666,1.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0565,"P(3,3,0.8)",3,1.0,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0565,"P(3,3,0.8) & T<tau",3,1.0,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0014,T<tau (1-of-1),10,0.5,0,0.0,,1
+pp_mh,SEQ-L-INJ-W@120,scene-0014,T<tau 2-of-3,10,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0014,"P(3,3,0.8)",10,0.5,1,0.3,2.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-0014,"P(3,3,0.8) & T<tau",10,0.5,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0968,T<tau (1-of-1),10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0968,T<tau 2-of-3,10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0968,"P(3,3,0.8)",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0968,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1059,T<tau (1-of-1),10,0.7,1,0.1,4.0,0
+pp_mh,SEQ-L-INJ-W@120,scene-1059,T<tau 2-of-3,10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1059,"P(3,3,0.8)",10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-1059,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0925,T<tau (1-of-1),10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0925,T<tau 2-of-3,10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0925,"P(3,3,0.8)",10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-W@120,scene-0925,"P(3,3,0.8) & T<tau",10,0.3,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0273,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0273,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0273,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0273,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0015,T<tau (1-of-1),7,1.0,1,0.42857142857142855,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0015,T<tau 2-of-3,7,1.0,1,0.42857142857142855,3.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0015,"P(3,3,0.8)",7,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0015,"P(3,3,0.8) & T<tau",7,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0104,T<tau (1-of-1),1,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0104,T<tau 2-of-3,1,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0104,"P(3,3,0.8)",1,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0104,"P(3,3,0.8) & T<tau",1,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0553,T<tau (1-of-1),10,1.0,1,0.3,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0553,T<tau 2-of-3,10,1.0,1,0.3,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0553,"P(3,3,0.8)",10,1.0,1,0.1,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0553,"P(3,3,0.8) & T<tau",10,1.0,1,0.1,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0909,T<tau (1-of-1),2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0909,T<tau 2-of-3,2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0909,"P(3,3,0.8)",2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0909,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0018,T<tau (1-of-1),7,1.0,1,0.5714285714285714,3.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0018,T<tau 2-of-3,7,1.0,1,0.42857142857142855,4.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0018,"P(3,3,0.8)",7,1.0,1,0.2857142857142857,5.0,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0018,"P(3,3,0.8) & T<tau",7,1.0,1,0.2857142857142857,5.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0564,T<tau (1-of-1),10,1.0,1,0.1,9.0,2
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0564,T<tau 2-of-3,10,1.0,0,0.0,,2
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0564,"P(3,3,0.8)",10,1.0,1,0.1,7.0,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0564,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0771,T<tau (1-of-1),10,1.0,1,0.1,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0771,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0771,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0331,T<tau (1-of-1),4,1.0,1,0.25,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0331,T<tau 2-of-3,4,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0331,"P(3,3,0.8)",4,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0331,"P(3,3,0.8) & T<tau",4,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0798,T<tau (1-of-1),8,1.0,1,0.25,4.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0798,T<tau 2-of-3,8,1.0,1,0.125,6.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0798,"P(3,3,0.8)",8,1.0,1,0.25,6.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0798,"P(3,3,0.8) & T<tau",8,1.0,1,0.125,6.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0276,T<tau (1-of-1),6,1.0,1,0.5,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0276,T<tau 2-of-3,6,1.0,1,0.3333333333333333,4.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0276,"P(3,3,0.8)",6,1.0,1,0.16666666666666666,5.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0276,"P(3,3,0.8) & T<tau",6,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0109,T<tau (1-of-1),3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0109,T<tau 2-of-3,3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0109,"P(3,3,0.8)",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0109,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0346,T<tau (1-of-1),8,1.0,1,0.25,5.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0346,T<tau 2-of-3,8,1.0,1,0.25,6.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0346,"P(3,3,0.8)",8,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0346,"P(3,3,0.8) & T<tau",8,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1065,T<tau (1-of-1),3,1.0,1,0.6666666666666666,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1065,T<tau 2-of-3,3,1.0,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1065,"P(3,3,0.8)",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1065,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0920,T<tau (1-of-1),3,1.0,1,0.6666666666666666,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0920,T<tau 2-of-3,3,1.0,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0920,"P(3,3,0.8)",3,1.0,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0920,"P(3,3,0.8) & T<tau",3,1.0,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0795,T<tau (1-of-1),3,1.0,1,0.3333333333333333,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0795,T<tau 2-of-3,3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0795,"P(3,3,0.8)",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0795,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0555,T<tau (1-of-1),6,0.5,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0555,T<tau 2-of-3,6,0.5,1,0.3333333333333333,3.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0555,"P(3,3,0.8)",6,0.5,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0555,"P(3,3,0.8) & T<tau",6,0.5,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0095,T<tau (1-of-1),10,1.0,1,0.1,5.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0095,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0095,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0095,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1068,T<tau (1-of-1),5,1.0,1,0.8,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1068,T<tau 2-of-3,5,1.0,1,0.8,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1068,"P(3,3,0.8)",5,1.0,1,0.2,3.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1068,"P(3,3,0.8) & T<tau",5,1.0,1,0.2,3.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0777,T<tau (1-of-1),10,1.0,1,0.4,3.0,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0777,T<tau 2-of-3,10,1.0,1,0.4,4.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0777,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0777,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0794,T<tau (1-of-1),10,1.0,0,0.0,,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0794,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0794,"P(3,3,0.8)",10,1.0,1,0.5,0.0,2
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0794,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0107,T<tau (1-of-1),2,1.0,1,0.5,0.0,3
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0107,T<tau 2-of-3,2,1.0,1,1.0,0.0,3
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0107,"P(3,3,0.8)",2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0107,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0632,T<tau (1-of-1),3,1.0,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0632,T<tau 2-of-3,3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0632,"P(3,3,0.8)",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0632,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0560,T<tau (1-of-1),10,0.1,1,0.6,0.0,3
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0560,T<tau 2-of-3,10,0.1,1,0.8,0.0,3
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0560,"P(3,3,0.8)",10,0.1,1,0.7,0.0,2
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0560,"P(3,3,0.8) & T<tau",10,0.1,1,0.6,0.0,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0110,T<tau (1-of-1),3,1.0,1,1.0,0.0,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0110,T<tau 2-of-3,3,1.0,1,0.6666666666666666,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0110,"P(3,3,0.8)",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0110,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0093,T<tau (1-of-1),2,1.0,1,0.5,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0093,T<tau 2-of-3,2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0093,"P(3,3,0.8)",2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0093,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0969,T<tau (1-of-1),10,1.0,1,0.7,1.0,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0969,T<tau 2-of-3,10,1.0,1,0.7,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0969,"P(3,3,0.8)",10,1.0,1,0.6,4.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0969,"P(3,3,0.8) & T<tau",10,1.0,1,0.4,4.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0101,T<tau (1-of-1),4,1.0,1,0.25,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0101,T<tau 2-of-3,4,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0101,"P(3,3,0.8)",4,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0101,"P(3,3,0.8) & T<tau",4,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0904,T<tau (1-of-1),2,0.5,1,1.0,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0904,T<tau 2-of-3,2,0.5,1,0.5,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0904,"P(3,3,0.8)",2,0.5,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0904,"P(3,3,0.8) & T<tau",2,0.5,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0924,T<tau (1-of-1),3,1.0,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0924,T<tau 2-of-3,3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0924,"P(3,3,0.8)",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0924,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0917,T<tau (1-of-1),5,0.0,1,0.2,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0917,T<tau 2-of-3,5,0.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0917,"P(3,3,0.8)",5,0.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0917,"P(3,3,0.8) & T<tau",5,0.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0012,T<tau (1-of-1),2,0.5,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0012,T<tau 2-of-3,2,0.5,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0012,"P(3,3,0.8)",2,0.5,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0012,"P(3,3,0.8) & T<tau",2,0.5,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0799,T<tau (1-of-1),6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0799,T<tau 2-of-3,6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0799,"P(3,3,0.8)",6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0799,"P(3,3,0.8) & T<tau",6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1067,T<tau (1-of-1),2,1.0,1,1.0,0.0,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1067,T<tau 2-of-3,2,1.0,1,0.5,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1067,"P(3,3,0.8)",2,1.0,0,0.0,,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1067,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0332,T<tau (1-of-1),6,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0332,T<tau 2-of-3,6,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0332,"P(3,3,0.8)",6,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0332,"P(3,3,0.8) & T<tau",6,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0565,T<tau (1-of-1),3,0.6666666666666666,1,0.3333333333333333,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0565,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0565,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0565,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0014,T<tau (1-of-1),10,1.0,1,0.2,1.0,1
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0014,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0014,"P(3,3,0.8)",10,1.0,1,0.1,9.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0014,"P(3,3,0.8) & T<tau",10,1.0,1,0.1,9.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0968,T<tau (1-of-1),10,1.0,1,0.9,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0968,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0968,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0968,"P(3,3,0.8) & T<tau",10,1.0,1,0.7,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1059,T<tau (1-of-1),10,0.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1059,T<tau 2-of-3,10,0.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1059,"P(3,3,0.8)",10,0.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-1059,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0925,T<tau (1-of-1),10,1.0,1,0.6,0.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0925,T<tau 2-of-3,10,1.0,1,0.5,5.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0925,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-C-GHOST-W@1.0,scene-0925,"P(3,3,0.8) & T<tau",10,1.0,1,0.5,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0273,T<tau (1-of-1),10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0273,T<tau 2-of-3,10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0273,"P(3,3,0.8)",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0273,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0015,T<tau (1-of-1),10,0.3,1,0.3,1.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0015,T<tau 2-of-3,10,0.3,1,0.3,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0015,"P(3,3,0.8)",10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0015,"P(3,3,0.8) & T<tau",10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0104,T<tau (1-of-1),10,0.1,1,0.2,0.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0104,T<tau 2-of-3,10,0.1,1,0.2,1.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0104,"P(3,3,0.8)",10,0.1,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0104,"P(3,3,0.8) & T<tau",10,0.1,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0553,T<tau (1-of-1),10,0.9,1,0.3,0.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0553,T<tau 2-of-3,10,0.9,1,0.3,1.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0553,"P(3,3,0.8)",10,0.9,1,0.4,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0553,"P(3,3,0.8) & T<tau",10,0.9,1,0.1,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0909,T<tau (1-of-1),10,1.0,1,0.7,1.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0909,T<tau 2-of-3,10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0909,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0909,"P(3,3,0.8) & T<tau",10,1.0,1,0.6,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0018,T<tau (1-of-1),10,0.8,1,0.1,8.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0018,T<tau 2-of-3,10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0018,"P(3,3,0.8)",10,0.8,0,0.0,,1
+pp_mh,SEQ-L-INJ-E@120,scene-0018,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0564,T<tau (1-of-1),10,1.0,1,0.1,9.0,2
+pp_mh,SEQ-L-INJ-E@120,scene-0564,T<tau 2-of-3,10,1.0,0,0.0,,2
+pp_mh,SEQ-L-INJ-E@120,scene-0564,"P(3,3,0.8)",10,1.0,1,0.2,2.0,1
+pp_mh,SEQ-L-INJ-E@120,scene-0564,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,1
+pp_mh,SEQ-L-INJ-E@120,scene-0771,T<tau (1-of-1),10,1.0,1,0.5,0.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0771,T<tau 2-of-3,10,1.0,1,0.4,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0771,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0331,T<tau (1-of-1),10,0.8,1,0.5,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0331,T<tau 2-of-3,10,0.8,1,0.5,3.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0331,"P(3,3,0.8)",10,0.8,1,0.5,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0331,"P(3,3,0.8) & T<tau",10,0.8,1,0.3,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0798,T<tau (1-of-1),10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0798,T<tau 2-of-3,10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0798,"P(3,3,0.8)",10,0.8,1,0.2,8.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0798,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0276,T<tau (1-of-1),10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0276,T<tau 2-of-3,10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0276,"P(3,3,0.8)",10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0276,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0109,T<tau (1-of-1),10,0.6,1,0.3,3.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0109,T<tau 2-of-3,10,0.6,1,0.3,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0109,"P(3,3,0.8)",10,0.6,1,0.3,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0109,"P(3,3,0.8) & T<tau",10,0.6,1,0.2,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0346,T<tau (1-of-1),10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0346,T<tau 2-of-3,10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0346,"P(3,3,0.8)",10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0346,"P(3,3,0.8) & T<tau",10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1065,T<tau (1-of-1),10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1065,T<tau 2-of-3,10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1065,"P(3,3,0.8)",10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1065,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0920,T<tau (1-of-1),10,0.2,1,0.2,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0920,T<tau 2-of-3,10,0.2,1,0.2,5.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0920,"P(3,3,0.8)",10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0920,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0795,T<tau (1-of-1),10,1.0,1,0.3,7.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0795,T<tau 2-of-3,10,1.0,1,0.2,8.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0795,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0795,"P(3,3,0.8) & T<tau",10,1.0,1,0.3,7.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0555,T<tau (1-of-1),10,1.0,1,0.6,1.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0555,T<tau 2-of-3,10,1.0,1,0.6,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0555,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0555,"P(3,3,0.8) & T<tau",10,1.0,1,0.5,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0095,T<tau (1-of-1),10,0.6,1,0.1,9.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0095,T<tau 2-of-3,10,0.6,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0095,"P(3,3,0.8)",10,0.6,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0095,"P(3,3,0.8) & T<tau",10,0.6,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1068,T<tau (1-of-1),10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1068,T<tau 2-of-3,10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1068,"P(3,3,0.8)",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1068,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0777,T<tau (1-of-1),10,1.0,1,0.7,1.0,1
+pp_mh,SEQ-L-INJ-E@120,scene-0777,T<tau 2-of-3,10,1.0,1,0.7,3.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0777,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0777,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0794,T<tau (1-of-1),10,0.0,0,0.0,,1
+pp_mh,SEQ-L-INJ-E@120,scene-0794,T<tau 2-of-3,10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0794,"P(3,3,0.8)",10,0.0,1,0.1,4.0,2
+pp_mh,SEQ-L-INJ-E@120,scene-0794,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,1
+pp_mh,SEQ-L-INJ-E@120,scene-0107,T<tau (1-of-1),10,0.0,0,0.0,,3
+pp_mh,SEQ-L-INJ-E@120,scene-0107,T<tau 2-of-3,10,0.0,0,0.0,,3
+pp_mh,SEQ-L-INJ-E@120,scene-0107,"P(3,3,0.8)",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0107,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0632,T<tau (1-of-1),10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0632,T<tau 2-of-3,10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0632,"P(3,3,0.8)",10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0632,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0560,T<tau (1-of-1),10,1.0,1,0.8,0.0,3
+pp_mh,SEQ-L-INJ-E@120,scene-0560,T<tau 2-of-3,10,1.0,1,1.0,0.0,3
+pp_mh,SEQ-L-INJ-E@120,scene-0560,"P(3,3,0.8)",10,1.0,1,0.8,0.0,2
+pp_mh,SEQ-L-INJ-E@120,scene-0560,"P(3,3,0.8) & T<tau",10,1.0,1,0.7,0.0,1
+pp_mh,SEQ-L-INJ-E@120,scene-0110,T<tau (1-of-1),10,0.0,1,0.1,8.0,1
+pp_mh,SEQ-L-INJ-E@120,scene-0110,T<tau 2-of-3,10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0110,"P(3,3,0.8)",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0110,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0093,T<tau (1-of-1),10,0.9,1,0.5,0.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0093,T<tau 2-of-3,10,0.9,1,0.5,1.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0093,"P(3,3,0.8)",10,0.9,1,0.3,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0093,"P(3,3,0.8) & T<tau",10,0.9,1,0.1,7.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0969,T<tau (1-of-1),10,0.7,1,0.3,4.0,1
+pp_mh,SEQ-L-INJ-E@120,scene-0969,T<tau 2-of-3,10,0.7,1,0.3,6.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0969,"P(3,3,0.8)",10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0969,"P(3,3,0.8) & T<tau",10,0.7,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0101,T<tau (1-of-1),10,0.8,1,0.1,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0101,T<tau 2-of-3,10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0101,"P(3,3,0.8)",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0101,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0904,T<tau (1-of-1),10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0904,T<tau 2-of-3,10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0904,"P(3,3,0.8)",10,0.2,1,0.1,9.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0904,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0924,T<tau (1-of-1),10,0.2,1,0.2,3.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0924,T<tau 2-of-3,10,0.2,1,0.1,5.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0924,"P(3,3,0.8)",10,0.2,1,0.2,7.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0924,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0917,T<tau (1-of-1),10,1.0,1,0.4,0.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0917,T<tau 2-of-3,10,1.0,1,0.3,5.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0917,"P(3,3,0.8)",10,1.0,1,0.6,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0917,"P(3,3,0.8) & T<tau",10,1.0,1,0.2,5.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0012,T<tau (1-of-1),10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0012,T<tau 2-of-3,10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0012,"P(3,3,0.8)",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0012,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0799,T<tau (1-of-1),10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0799,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0799,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0799,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1067,T<tau (1-of-1),10,0.4,1,0.4,0.0,1
+pp_mh,SEQ-L-INJ-E@120,scene-1067,T<tau 2-of-3,10,0.4,1,0.4,1.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-1067,"P(3,3,0.8)",10,0.4,1,0.2,2.0,1
+pp_mh,SEQ-L-INJ-E@120,scene-1067,"P(3,3,0.8) & T<tau",10,0.4,1,0.1,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0332,T<tau (1-of-1),10,1.0,1,0.7,1.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0332,T<tau 2-of-3,10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0332,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0332,"P(3,3,0.8) & T<tau",10,1.0,1,0.6,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0565,T<tau (1-of-1),10,1.0,1,1.0,0.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0565,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0565,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0565,"P(3,3,0.8) & T<tau",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0014,T<tau (1-of-1),10,1.0,1,0.1,1.0,1
+pp_mh,SEQ-L-INJ-E@120,scene-0014,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0014,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0014,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0968,T<tau (1-of-1),10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0968,T<tau 2-of-3,10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0968,"P(3,3,0.8)",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0968,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1059,T<tau (1-of-1),10,1.0,1,0.1,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-1059,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-1059,"P(3,3,0.8)",10,1.0,1,0.2,3.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-1059,"P(3,3,0.8) & T<tau",10,1.0,1,0.1,4.0,0
+pp_mh,SEQ-L-INJ-E@120,scene-0925,T<tau (1-of-1),10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0925,T<tau 2-of-3,10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0925,"P(3,3,0.8)",10,0.3,0,0.0,,0
+pp_mh,SEQ-L-INJ-E@120,scene-0925,"P(3,3,0.8) & T<tau",10,0.3,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0015,T<tau (1-of-1),10,1.0,1,0.9,0.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0015,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0015,"P(3,3,0.8)",10,1.0,1,0.2,6.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0015,"P(3,3,0.8) & T<tau",10,1.0,1,0.1,7.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0553,T<tau (1-of-1),5,1.0,1,0.2,0.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0553,T<tau 2-of-3,5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0553,"P(3,3,0.8)",5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0553,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0018,T<tau (1-of-1),7,1.0,1,0.5714285714285714,3.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0018,T<tau 2-of-3,7,1.0,1,0.42857142857142855,4.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0018,"P(3,3,0.8)",7,1.0,1,0.42857142857142855,4.0,1
+pp_mh,SEQ-L-REM@1.0,scene-0018,"P(3,3,0.8) & T<tau",7,1.0,1,0.42857142857142855,4.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0564,T<tau (1-of-1),10,1.0,0,0.0,,2
+pp_mh,SEQ-L-REM@1.0,scene-0564,T<tau 2-of-3,10,1.0,0,0.0,,2
+pp_mh,SEQ-L-REM@1.0,scene-0564,"P(3,3,0.8)",10,1.0,1,0.8,2.0,1
+pp_mh,SEQ-L-REM@1.0,scene-0564,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,1
+pp_mh,SEQ-L-REM@1.0,scene-0798,T<tau (1-of-1),10,1.0,1,0.1,1.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0798,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0798,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0798,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0109,T<tau (1-of-1),5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0109,T<tau 2-of-3,5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0109,"P(3,3,0.8)",5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0109,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0795,T<tau (1-of-1),5,1.0,1,0.6,1.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0795,T<tau 2-of-3,5,1.0,1,0.6,2.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0795,"P(3,3,0.8)",5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0795,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0095,T<tau (1-of-1),10,1.0,1,0.7,0.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0095,T<tau 2-of-3,10,1.0,1,0.7,1.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0095,"P(3,3,0.8)",10,1.0,1,0.8,2.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0095,"P(3,3,0.8) & T<tau",10,1.0,1,0.5,2.0,0
+pp_mh,SEQ-L-REM@1.0,scene-1068,T<tau (1-of-1),10,1.0,1,0.3,3.0,0
+pp_mh,SEQ-L-REM@1.0,scene-1068,T<tau 2-of-3,10,1.0,1,0.2,4.0,0
+pp_mh,SEQ-L-REM@1.0,scene-1068,"P(3,3,0.8)",10,1.0,1,0.3,3.0,0
+pp_mh,SEQ-L-REM@1.0,scene-1068,"P(3,3,0.8) & T<tau",10,1.0,1,0.2,3.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0794,T<tau (1-of-1),10,1.0,1,0.9,1.0,1
+pp_mh,SEQ-L-REM@1.0,scene-0794,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0794,"P(3,3,0.8)",10,1.0,1,1.0,0.0,2
+pp_mh,SEQ-L-REM@1.0,scene-0794,"P(3,3,0.8) & T<tau",10,1.0,1,0.9,1.0,1
+pp_mh,SEQ-L-REM@1.0,scene-0107,T<tau (1-of-1),7,1.0,1,0.5714285714285714,2.0,3
+pp_mh,SEQ-L-REM@1.0,scene-0107,T<tau 2-of-3,7,1.0,1,0.5714285714285714,3.0,3
+pp_mh,SEQ-L-REM@1.0,scene-0107,"P(3,3,0.8)",7,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0107,"P(3,3,0.8) & T<tau",7,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0969,T<tau (1-of-1),5,1.0,0,0.0,,1
+pp_mh,SEQ-L-REM@1.0,scene-0969,T<tau 2-of-3,5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0969,"P(3,3,0.8)",5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0969,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0799,T<tau (1-of-1),10,1.0,1,0.1,5.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0799,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0799,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0799,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-1067,T<tau (1-of-1),10,1.0,1,0.6,0.0,1
+pp_mh,SEQ-L-REM@1.0,scene-1067,T<tau 2-of-3,10,1.0,1,0.5,1.0,0
+pp_mh,SEQ-L-REM@1.0,scene-1067,"P(3,3,0.8)",10,1.0,1,0.3,2.0,1
+pp_mh,SEQ-L-REM@1.0,scene-1067,"P(3,3,0.8) & T<tau",10,1.0,1,0.2,2.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0565,T<tau (1-of-1),10,1.0,1,1.0,0.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0565,T<tau 2-of-3,10,1.0,1,0.9,1.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0565,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0565,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-L-REM@1.0,scene-0014,T<tau (1-of-1),10,1.0,1,0.3,5.0,1
+pp_mh,SEQ-L-REM@1.0,scene-0014,T<tau 2-of-3,10,1.0,1,0.1,9.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0014,"P(3,3,0.8)",10,1.0,1,0.7,2.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0014,"P(3,3,0.8) & T<tau",10,1.0,1,0.2,5.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0925,T<tau (1-of-1),8,1.0,1,0.875,0.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0925,T<tau 2-of-3,8,1.0,1,0.875,1.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0925,"P(3,3,0.8)",8,1.0,1,0.125,4.0,0
+pp_mh,SEQ-L-REM@1.0,scene-0925,"P(3,3,0.8) & T<tau",8,1.0,1,0.125,4.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0273,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0273,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0273,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0273,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0015,T<tau (1-of-1),7,1.0,1,0.14285714285714285,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0015,T<tau 2-of-3,7,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0015,"P(3,3,0.8)",7,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0015,"P(3,3,0.8) & T<tau",7,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0104,T<tau (1-of-1),1,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0104,T<tau 2-of-3,1,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0104,"P(3,3,0.8)",1,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0104,"P(3,3,0.8) & T<tau",1,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0553,T<tau (1-of-1),10,0.9,1,0.1,7.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0553,T<tau 2-of-3,10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0553,"P(3,3,0.8)",10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0553,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0909,T<tau (1-of-1),2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0909,T<tau 2-of-3,2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0909,"P(3,3,0.8)",2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0909,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0018,T<tau (1-of-1),7,0.8571428571428571,1,0.14285714285714285,5.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0018,T<tau 2-of-3,7,0.8571428571428571,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0018,"P(3,3,0.8)",7,0.8571428571428571,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0018,"P(3,3,0.8) & T<tau",7,0.8571428571428571,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0564,T<tau (1-of-1),10,0.9,1,0.1,9.0,2
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0564,T<tau 2-of-3,10,0.9,0,0.0,,2
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0564,"P(3,3,0.8)",10,0.9,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0564,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0771,T<tau (1-of-1),10,1.0,1,0.5,0.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0771,T<tau 2-of-3,10,1.0,1,0.5,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0771,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0331,T<tau (1-of-1),4,0.0,1,0.25,0.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0331,T<tau 2-of-3,4,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0331,"P(3,3,0.8)",4,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0331,"P(3,3,0.8) & T<tau",4,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0798,T<tau (1-of-1),8,1.0,1,0.25,6.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0798,T<tau 2-of-3,8,1.0,1,0.125,7.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0798,"P(3,3,0.8)",8,1.0,1,0.25,6.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0798,"P(3,3,0.8) & T<tau",8,1.0,1,0.25,6.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0276,T<tau (1-of-1),6,0.8333333333333334,1,0.5,0.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0276,T<tau 2-of-3,6,0.8333333333333334,1,0.3333333333333333,4.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0276,"P(3,3,0.8)",6,0.8333333333333334,1,0.16666666666666666,5.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0276,"P(3,3,0.8) & T<tau",6,0.8333333333333334,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0109,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0109,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0109,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0109,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0346,T<tau (1-of-1),8,0.625,1,0.125,6.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0346,T<tau 2-of-3,8,0.625,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0346,"P(3,3,0.8)",8,0.625,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0346,"P(3,3,0.8) & T<tau",8,0.625,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1065,T<tau (1-of-1),3,0.3333333333333333,1,0.3333333333333333,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1065,T<tau 2-of-3,3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1065,"P(3,3,0.8)",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1065,"P(3,3,0.8) & T<tau",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0920,T<tau (1-of-1),3,0.3333333333333333,1,1.0,0.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0920,T<tau 2-of-3,3,0.3333333333333333,1,0.6666666666666666,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0920,"P(3,3,0.8)",3,0.3333333333333333,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0920,"P(3,3,0.8) & T<tau",3,0.3333333333333333,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0795,T<tau (1-of-1),3,1.0,1,1.0,0.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0795,T<tau 2-of-3,3,1.0,1,0.6666666666666666,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0795,"P(3,3,0.8)",3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0795,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0555,T<tau (1-of-1),6,0.5,1,0.6666666666666666,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0555,T<tau 2-of-3,6,0.5,1,0.5,3.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0555,"P(3,3,0.8)",6,0.5,1,0.16666666666666666,5.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0555,"P(3,3,0.8) & T<tau",6,0.5,1,0.16666666666666666,5.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0095,T<tau (1-of-1),10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0095,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0095,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0095,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1068,T<tau (1-of-1),5,1.0,1,0.4,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1068,T<tau 2-of-3,5,1.0,1,0.4,3.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1068,"P(3,3,0.8)",5,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1068,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0777,T<tau (1-of-1),10,1.0,1,0.3,4.0,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0777,T<tau 2-of-3,10,1.0,1,0.1,6.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0777,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0777,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0794,T<tau (1-of-1),10,0.2,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0794,T<tau 2-of-3,10,0.2,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0794,"P(3,3,0.8)",10,0.2,0,0.0,,2
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0794,"P(3,3,0.8) & T<tau",10,0.2,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0107,T<tau (1-of-1),2,0.0,1,0.5,0.0,3
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0107,T<tau 2-of-3,2,0.0,1,1.0,0.0,3
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0107,"P(3,3,0.8)",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0107,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0632,T<tau (1-of-1),3,0.3333333333333333,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0632,T<tau 2-of-3,3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0632,"P(3,3,0.8)",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0632,"P(3,3,0.8) & T<tau",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0560,T<tau (1-of-1),10,0.1,1,0.6,0.0,3
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0560,T<tau 2-of-3,10,0.1,1,0.8,0.0,3
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0560,"P(3,3,0.8)",10,0.1,1,1.0,0.0,2
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0560,"P(3,3,0.8) & T<tau",10,0.1,1,0.6,0.0,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0110,T<tau (1-of-1),3,0.0,1,1.0,0.0,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0110,T<tau 2-of-3,3,0.0,1,0.6666666666666666,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0110,"P(3,3,0.8)",3,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0110,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0093,T<tau (1-of-1),2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0093,T<tau 2-of-3,2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0093,"P(3,3,0.8)",2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0093,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0969,T<tau (1-of-1),10,0.9,1,0.1,2.0,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0969,T<tau 2-of-3,10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0969,"P(3,3,0.8)",10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0969,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0101,T<tau (1-of-1),4,0.75,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0101,T<tau 2-of-3,4,0.75,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0101,"P(3,3,0.8)",4,0.75,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0101,"P(3,3,0.8) & T<tau",4,0.75,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0904,T<tau (1-of-1),2,0.0,1,1.0,0.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0904,T<tau 2-of-3,2,0.0,1,0.5,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0904,"P(3,3,0.8)",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0904,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0924,T<tau (1-of-1),3,0.0,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0924,T<tau 2-of-3,3,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0924,"P(3,3,0.8)",3,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0924,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0917,T<tau (1-of-1),5,0.0,1,0.4,0.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0917,T<tau 2-of-3,5,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0917,"P(3,3,0.8)",5,0.0,1,0.4,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0917,"P(3,3,0.8) & T<tau",5,0.0,1,0.2,3.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0012,T<tau (1-of-1),2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0012,T<tau 2-of-3,2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0012,"P(3,3,0.8)",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0012,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0799,T<tau (1-of-1),6,0.6666666666666666,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0799,T<tau 2-of-3,6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0799,"P(3,3,0.8)",6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0799,"P(3,3,0.8) & T<tau",6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1067,T<tau (1-of-1),2,0.5,1,1.0,0.0,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1067,T<tau 2-of-3,2,0.5,1,0.5,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1067,"P(3,3,0.8)",2,0.5,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1067,"P(3,3,0.8) & T<tau",2,0.5,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0332,T<tau (1-of-1),6,0.3333333333333333,1,0.5,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0332,T<tau 2-of-3,6,0.3333333333333333,1,0.5,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0332,"P(3,3,0.8)",6,0.3333333333333333,1,0.16666666666666666,3.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0332,"P(3,3,0.8) & T<tau",6,0.3333333333333333,1,0.16666666666666666,3.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0565,T<tau (1-of-1),3,0.6666666666666666,1,0.6666666666666666,0.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0565,T<tau 2-of-3,3,0.6666666666666666,1,0.6666666666666666,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0565,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0565,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0014,T<tau (1-of-1),10,0.5,1,0.1,9.0,1
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0014,T<tau 2-of-3,10,0.5,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0014,"P(3,3,0.8)",10,0.5,1,0.1,9.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0014,"P(3,3,0.8) & T<tau",10,0.5,1,0.1,9.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0968,T<tau (1-of-1),10,0.1,1,0.9,0.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0968,T<tau 2-of-3,10,0.1,1,0.9,1.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0968,"P(3,3,0.8)",10,0.1,1,0.8,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0968,"P(3,3,0.8) & T<tau",10,0.1,1,0.7,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1059,T<tau (1-of-1),10,0.0,1,0.1,4.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1059,T<tau 2-of-3,10,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1059,"P(3,3,0.8)",10,0.0,1,0.4,2.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-1059,"P(3,3,0.8) & T<tau",10,0.0,1,0.1,4.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0925,T<tau (1-of-1),10,0.8,1,0.1,9.0,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0925,T<tau 2-of-3,10,0.8,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0925,"P(3,3,0.8)",10,0.8,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@1.0,scene-0925,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0273,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0273,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0273,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0273,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0015,T<tau (1-of-1),7,0.8571428571428571,1,0.14285714285714285,1.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0015,T<tau 2-of-3,7,0.8571428571428571,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0015,"P(3,3,0.8)",7,0.8571428571428571,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0015,"P(3,3,0.8) & T<tau",7,0.8571428571428571,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0104,T<tau (1-of-1),1,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0104,T<tau 2-of-3,1,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0104,"P(3,3,0.8)",1,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0104,"P(3,3,0.8) & T<tau",1,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0553,T<tau (1-of-1),10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0553,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0553,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0553,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0909,T<tau (1-of-1),2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0909,T<tau 2-of-3,2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0909,"P(3,3,0.8)",2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0909,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0018,T<tau (1-of-1),7,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0018,T<tau 2-of-3,7,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0018,"P(3,3,0.8)",7,1.0,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0018,"P(3,3,0.8) & T<tau",7,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0564,T<tau (1-of-1),10,1.0,1,0.1,9.0,2
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0564,T<tau 2-of-3,10,1.0,0,0.0,,2
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0564,"P(3,3,0.8)",10,1.0,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0564,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0771,T<tau (1-of-1),10,1.0,1,0.4,2.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0771,T<tau 2-of-3,10,1.0,1,0.1,9.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0771,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0771,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0331,T<tau (1-of-1),4,0.25,1,0.25,0.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0331,T<tau 2-of-3,4,0.25,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0331,"P(3,3,0.8)",4,0.25,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0331,"P(3,3,0.8) & T<tau",4,0.25,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0798,T<tau (1-of-1),8,0.875,1,0.125,7.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0798,T<tau 2-of-3,8,0.875,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0798,"P(3,3,0.8)",8,0.875,1,0.25,6.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0798,"P(3,3,0.8) & T<tau",8,0.875,1,0.125,7.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0276,T<tau (1-of-1),6,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0276,T<tau 2-of-3,6,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0276,"P(3,3,0.8)",6,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0276,"P(3,3,0.8) & T<tau",6,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0109,T<tau (1-of-1),3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0109,T<tau 2-of-3,3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0109,"P(3,3,0.8)",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0109,"P(3,3,0.8) & T<tau",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0346,T<tau (1-of-1),8,0.375,1,0.125,5.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0346,T<tau 2-of-3,8,0.375,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0346,"P(3,3,0.8)",8,0.375,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0346,"P(3,3,0.8) & T<tau",8,0.375,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1065,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1065,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1065,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1065,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0920,T<tau (1-of-1),3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0920,T<tau 2-of-3,3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0920,"P(3,3,0.8)",3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0920,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0795,T<tau (1-of-1),3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0795,T<tau 2-of-3,3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0795,"P(3,3,0.8)",3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0795,"P(3,3,0.8) & T<tau",3,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0555,T<tau (1-of-1),6,0.5,1,0.8333333333333334,1.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0555,T<tau 2-of-3,6,0.5,1,0.6666666666666666,2.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0555,"P(3,3,0.8)",6,0.5,1,0.16666666666666666,5.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0555,"P(3,3,0.8) & T<tau",6,0.5,1,0.16666666666666666,5.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0095,T<tau (1-of-1),10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0095,T<tau 2-of-3,10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0095,"P(3,3,0.8)",10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0095,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1068,T<tau (1-of-1),5,1.0,1,0.2,4.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1068,T<tau 2-of-3,5,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1068,"P(3,3,0.8)",5,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1068,"P(3,3,0.8) & T<tau",5,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0777,T<tau (1-of-1),10,1.0,1,0.1,0.0,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0777,T<tau 2-of-3,10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0777,"P(3,3,0.8)",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0777,"P(3,3,0.8) & T<tau",10,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0794,T<tau (1-of-1),10,0.3,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0794,T<tau 2-of-3,10,0.3,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0794,"P(3,3,0.8)",10,0.3,0,0.0,,2
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0794,"P(3,3,0.8) & T<tau",10,0.3,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0107,T<tau (1-of-1),2,0.0,1,0.5,0.0,3
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0107,T<tau 2-of-3,2,0.0,1,1.0,0.0,3
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0107,"P(3,3,0.8)",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0107,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0632,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0632,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0632,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0632,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0560,T<tau (1-of-1),10,0.1,1,0.9,0.0,3
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0560,T<tau 2-of-3,10,0.1,1,1.0,0.0,3
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0560,"P(3,3,0.8)",10,0.1,1,1.0,0.0,2
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0560,"P(3,3,0.8) & T<tau",10,0.1,1,0.9,0.0,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0110,T<tau (1-of-1),3,0.0,1,1.0,0.0,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0110,T<tau 2-of-3,3,0.0,1,0.6666666666666666,1.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0110,"P(3,3,0.8)",3,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0110,"P(3,3,0.8) & T<tau",3,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0093,T<tau (1-of-1),2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0093,T<tau 2-of-3,2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0093,"P(3,3,0.8)",2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0093,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0969,T<tau (1-of-1),10,0.9,1,0.1,3.0,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0969,T<tau 2-of-3,10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0969,"P(3,3,0.8)",10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0969,"P(3,3,0.8) & T<tau",10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0101,T<tau (1-of-1),4,0.5,1,0.25,2.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0101,T<tau 2-of-3,4,0.5,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0101,"P(3,3,0.8)",4,0.5,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0101,"P(3,3,0.8) & T<tau",4,0.5,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0904,T<tau (1-of-1),2,0.0,1,1.0,0.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0904,T<tau 2-of-3,2,0.0,1,0.5,1.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0904,"P(3,3,0.8)",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0904,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0924,T<tau (1-of-1),3,0.3333333333333333,1,0.3333333333333333,2.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0924,T<tau 2-of-3,3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0924,"P(3,3,0.8)",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0924,"P(3,3,0.8) & T<tau",3,0.3333333333333333,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0917,T<tau (1-of-1),5,0.0,1,0.4,0.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0917,T<tau 2-of-3,5,0.0,1,0.4,1.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0917,"P(3,3,0.8)",5,0.0,1,0.4,3.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0917,"P(3,3,0.8) & T<tau",5,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0012,T<tau (1-of-1),2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0012,T<tau 2-of-3,2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0012,"P(3,3,0.8)",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0012,"P(3,3,0.8) & T<tau",2,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0799,T<tau (1-of-1),6,0.6666666666666666,1,0.16666666666666666,5.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0799,T<tau 2-of-3,6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0799,"P(3,3,0.8)",6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0799,"P(3,3,0.8) & T<tau",6,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1067,T<tau (1-of-1),2,1.0,1,1.0,0.0,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1067,T<tau 2-of-3,2,1.0,1,0.5,1.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1067,"P(3,3,0.8)",2,1.0,0,0.0,,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1067,"P(3,3,0.8) & T<tau",2,1.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0332,T<tau (1-of-1),6,0.3333333333333333,1,0.5,1.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0332,T<tau 2-of-3,6,0.3333333333333333,1,0.5,2.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0332,"P(3,3,0.8)",6,0.3333333333333333,1,0.16666666666666666,3.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0332,"P(3,3,0.8) & T<tau",6,0.3333333333333333,1,0.16666666666666666,3.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0565,T<tau (1-of-1),3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0565,T<tau 2-of-3,3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0565,"P(3,3,0.8)",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0565,"P(3,3,0.8) & T<tau",3,0.6666666666666666,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0014,T<tau (1-of-1),10,0.9,1,0.1,9.0,1
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0014,T<tau 2-of-3,10,0.9,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0014,"P(3,3,0.8)",10,0.9,1,0.1,9.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0014,"P(3,3,0.8) & T<tau",10,0.9,1,0.1,9.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0968,T<tau (1-of-1),10,0.1,1,0.9,0.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0968,T<tau 2-of-3,10,0.1,1,0.9,1.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0968,"P(3,3,0.8)",10,0.1,1,0.8,2.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0968,"P(3,3,0.8) & T<tau",10,0.1,1,0.7,2.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1059,T<tau (1-of-1),10,0.0,1,0.2,4.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1059,T<tau 2-of-3,10,0.0,1,0.1,6.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1059,"P(3,3,0.8)",10,0.0,1,0.2,2.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-1059,"P(3,3,0.8) & T<tau",10,0.0,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0925,T<tau (1-of-1),10,0.8,1,0.1,9.0,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0925,T<tau 2-of-3,10,0.8,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0925,"P(3,3,0.8)",10,0.8,0,0.0,,0
+pp_mh,SEQ-CO-GHOST-W@0.5,scene-0925,"P(3,3,0.8) & T<tau",10,0.8,0,0.0,,0

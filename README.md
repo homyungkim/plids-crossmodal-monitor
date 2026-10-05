@@ -65,6 +65,7 @@ All experiments were run in Kaggle notebooks (Python 3.13, PyTorch 2.11 + CUDA 1
 | 3 | NB-3 | `xmodal-nb1-output`, `xmodal-nb2-heldout` | CPU | `xmodal-nb3-output` |
 | 4 | NB-4 | `xmodal-nb3-output` | CPU | figures, `results_for_manuscript.md` |
 | 5 (optional) | NB-5 | nuScenes-mini (with sweeps), checkpoints, `xmodal-nb1-output` | GPU T4 | `out/nb5/` |
+| 6 (optional) | NB-6 | nuScenes keyframes, checkpoints, `xmodal-nb1-output`, `xmodal-nb3-output`, `xmodal-nb2-heldout` | GPU T4 | `out/nb6/` (object-level persistence, Section 8.5; results in `results/nb6/`) |
 
 Data sources (not redistributed here; please obtain them under their own licences):
 - nuScenes v1.0 (CC BY-NC-SA 4.0): https://www.nuscenes.org — Kaggle keyframe mirror used: `sahangunasekara92/nuscenes-v1-0-full-keyframes`; nuScenes-mini: `aadimator/nuscenes-mini`
