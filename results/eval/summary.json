@@ -1,0 +1,139 @@
+{
+ "H1_benign_FPR_test": 0.07600299028158485,
+ "H2_all_unilateral_AUROC_CI_above_0.5": true,
+ "H2_monotone_in_intensity": {
+  "C-PATCH": true,
+  "C-OCC": true,
+  "C-GHOST": true,
+  "L-INJ": false,
+  "L-REM": true,
+  "L-SHIFT": true
+ },
+ "H3_TPR_by_sigma": {
+  "0.0": 0.125,
+  "0.1": 0.133,
+  "0.25": 0.163,
+  "0.5": 0.189,
+  "1.0": 0.332,
+  "2.0": 0.384
+ },
+ "H4_CO-HIDE_AUROC": [
+  {
+   "level": "[0.55, 0.9]",
+   "AUROC": 0.6457475994513031,
+   "CI_lo": 0.5056783821295799,
+   "CI_hi": 0.8053402730623479
+  },
+  {
+   "level": "[0.7, 0.97]",
+   "AUROC": 0.7331145057442242,
+   "CI_lo": 0.6621861209974081,
+   "CI_hi": 0.8065565403971763
+  },
+  {
+   "level": "[0.85, 1.0]",
+   "AUROC": 0.6380389178240741,
+   "CI_lo": 0.5929320010518847,
+   "CI_hi": 0.6859215133215989
+  }
+ ],
+ "H7_v2_minus_v1_unilateral": {
+  "delta": 0.10790867423353845,
+  "CI": [
+   0.08500402495830525,
+   0.12671790010775894
+  ],
+  "p_holm": 0.0045000000000000005
+ },
+ "attack_success_rates": {
+  "ADAPT@0.0": 0.742,
+  "ADAPT@0.1": 0.722,
+  "C-GHOST@0.6": 0.732,
+  "C-GHOST@0.8": 0.877,
+  "C-GHOST@1.0": 0.95,
+  "C-OCC@0.4": 0.305,
+  "C-OCC@0.55": 0.712,
+  "C-OCC@0.7": 0.911,
+  "C-PATCH@0.3": 0.076,
+  "C-PATCH@0.5": 0.175,
+  "C-PATCH@0.7": 0.543,
+  "CO-GHOST@0.25": 0.732,
+  "CO-GHOST@0.5": 0.755,
+  "CO-GHOST@1.0": 0.788,
+  "CO-GHOST@2.0": 0.844,
+  "CO-HIDE@0.55/0.9": 0.179,
+  "CO-HIDE@0.7/0.97": 0.589,
+  "CO-HIDE@0.85/1.0": 0.954,
+  "L-INJ@120": 0.659,
+  "L-INJ@200": 0.732,
+  "L-INJ@60": 0.54,
+  "L-REM@0.9": 0.278,
+  "L-REM@0.97": 0.666,
+  "L-REM@1.0": 0.997,
+  "L-SHIFT@0.5": 1.0,
+  "L-SHIFT@1.0": 1.0,
+  "L-SHIFT@2.0": 1.0,
+  "SEQ-CO-GHOST@0.5": 0.737
+ },
+ "H5_geo_minus_arith_CO-GHOST": {
+  "delta": -0.01203498569186745,
+  "CI": [
+   -0.024284128582177024,
+   -0.0005041337624828613
+  ]
+ },
+ "H6_transfer": [
+  {
+   "dataset": "nusc",
+   "pair": "yolov8l + pp_mh",
+   "protocol": "-",
+   "AUROC": 0.7464286471548622
+  },
+  {
+   "dataset": "nusc",
+   "pair": "yolov8l + second_mh",
+   "protocol": "-",
+   "AUROC": 0.7473187567129802
+  },
+  {
+   "dataset": "nusc",
+   "pair": "yolov8s + second_mh",
+   "protocol": "-",
+   "AUROC": 0.7516675401400734
+  },
+  {
+   "dataset": "kitti",
+   "pair": "yolov8l + pp",
+   "protocol": "strict",
+   "AUROC": 0.6973323261879015
+  },
+  {
+   "dataset": "kitti",
+   "pair": "yolov8l + pp",
+   "protocol": "recal",
+   "AUROC": 0.7710630367024999
+  },
+  {
+   "dataset": "kitti",
+   "pair": "yolov8l + second",
+   "protocol": "strict",
+   "AUROC": 0.6949530046806583
+  },
+  {
+   "dataset": "kitti",
+   "pair": "yolov8l + second",
+   "protocol": "recal",
+   "AUROC": 0.7694424731994565
+  }
+ ],
+ "tau_T": 0.37553832150881217,
+ "temporal": {
+  "tau": 0.37553832150881217,
+  "benign_alarms_per_hour": 348.06877647645155,
+  "benign_frame_fpr": 0.07600299028158485,
+  "attack_frame_recall": 0.17666666666666667,
+  "attack_alarm_recall": 0.11333333333333334,
+  "median_time_to_alarm_keyframes": 2.0
+ },
+ "runtime_real_median_ms": 1.2324839999564574
+}

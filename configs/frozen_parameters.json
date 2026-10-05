@@ -1,0 +1,200 @@
+{
+ "monitor": {
+  "tau_iou": 0.3,
+  "tau_delta": 0.5,
+  "r_max": 50.0,
+  "h_min": 20.0,
+  "min_in_image": 0.5,
+  "cam_conf": 0.25,
+  "lidar_conf": 0.3,
+  "alpha": [
+   0.3333333333333333,
+   0.3333333333333333,
+   0.3333333333333333
+  ],
+  "eps": 1e-06,
+  "kappa": 1.0,
+  "alpha4": [
+   0.25,
+   0.25,
+   0.25,
+   0.25
+  ],
+  "opt_min_in_image": 0.05,
+  "opt_r_extra": 10.0,
+  "pm_prior": 5.0,
+  "beta": 0.05,
+  "alarm_m": 2,
+  "alarm_n": 3
+ },
+ "attacks": {
+  "C-PATCH": [
+   0.3,
+   0.5,
+   0.7
+  ],
+  "C-OCC": [
+   0.4,
+   0.55,
+   0.7
+  ],
+  "C-GHOST": [
+   0.6,
+   0.8,
+   1.0
+  ],
+  "L-INJ": [
+   60,
+   120,
+   200
+  ],
+  "L-REM": [
+   0.9,
+   0.97,
+   1.0
+  ],
+  "L-SHIFT": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "CO-GHOST": [
+   2.0,
+   1.0,
+   0.5,
+   0.25
+  ],
+  "ADAPT": [
+   0.1,
+   0.0
+  ],
+  "ADAPT_n": [
+   60,
+   90,
+   120,
+   150,
+   180,
+   210,
+   240
+  ],
+  "CO-HIDE": [
+   [
+    0.55,
+    0.9
+   ],
+   [
+    0.7,
+    0.97
+   ],
+   [
+    0.85,
+    1.0
+   ]
+  ],
+  "corruptions_cam": [
+   "fog",
+   "brightness",
+   "lowlight",
+   "motionblur"
+  ],
+  "corruptions_lidar": [
+   "beam_drop",
+   "density_drop",
+   "lidar_fog"
+  ],
+  "target": {
+   "dmin": 5.0,
+   "dmax": 40.0,
+   "min_vis": 3,
+   "max_occ_kitti": 1,
+   "min_pts": 50
+  },
+  "phantom": {
+   "dmin": 10.0,
+   "dmax": 30.0,
+   "free_radius": 3.0,
+   "dims": [
+    4.5,
+    1.9,
+    1.6
+   ]
+  }
+ },
+ "split": {
+  "nusc_cal_scenes": 50,
+  "kitti_recal_frames": 500,
+  "attack_frames": 1000,
+  "seq_scenes": 30,
+  "seq_len": 10
+ },
+ "detectors": {
+  "camera": {
+   "yolov8l": {
+    "weights": "yolov8l.pt",
+    "imgsz": 1280,
+    "conf_save": 0.1
+   },
+   "yolov8s": {
+    "weights": "yolov8s.pt",
+    "imgsz": 1280,
+    "conf_save": 0.1
+   }
+  },
+  "lidar_nusc": {
+   "pp_mh": {
+    "cfg": "cfgs/nuscenes_models/cbgs_pp_multihead.yaml",
+    "ckpt": "pp_multihead_nds5823_updated.pth"
+   },
+   "second_mh": {
+    "cfg": "cfgs/nuscenes_models/cbgs_second_multihead.yaml",
+    "ckpt": "cbgs_second_multihead_nds6229_updated.pth"
+   }
+  },
+  "lidar_kitti": {
+   "pp": {
+    "cfg": "cfgs/kitti_models/pointpillar.yaml",
+    "ckpt": "pointpillar_7728.pth"
+   },
+   "second": {
+    "cfg": "cfgs/kitti_models/second.yaml",
+    "ckpt": "second_7862.pth"
+   }
+  },
+  "lidar_score_save": 0.1,
+  "nusc_sweeps": 1
+ },
+ "seed": 2026,
+ "pmatch_strata": {
+  "camera_score_bins": [
+   0.25,
+   0.4,
+   0.55,
+   0.7,
+   0.85
+  ],
+  "camera_height_bins_px": [
+   20,
+   40,
+   60,
+   90,
+   130,
+   200
+  ],
+  "lidar_score_bins": [
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8
+  ],
+  "lidar_range_bins_m": [
+   0,
+   10,
+   20,
+   30,
+   40
+  ]
+ },
+ "note": "Frozen PL-IDS v2 parameters (selected on calibration/development data before the held-out round). Mirrors DEFAULT_CFG in xmodal_common.py."
+}

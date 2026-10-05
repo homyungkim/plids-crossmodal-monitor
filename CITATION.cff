@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "PL-IDS: Cross-Modal Trustworthiness Monitoring for Perception Security"
+authors:
+  - family-names: Kim
+    given-names: Ho Myung
+    affiliation: "Corporate Research Institute, Wagle Media Co., Ltd."
+    email: homyung.kim@gmail.com
+license: MIT
+version: 1.0.0
+date-released: 2026-10-05
+repository-code: "https://github.com/homyungkim/plids-crossmodal-monitor"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Kim
+      given-names: Ho Myung
+  title: "Cross-Modal Trustworthiness Monitoring for Execution-Stage Perception Security in Autonomous Systems"
+  journal: "Journal of Information Security and Applications"
+  year: 2026
+  notes: "Submitted. Update volume, article number and DOI after acceptance."
