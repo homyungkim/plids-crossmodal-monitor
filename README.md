@@ -1,8 +1,10 @@
 # PL-IDS: Cross-Modal Trustworthiness Monitoring for Perception Security
 
-Code, notebooks and results for the paper
+Code, notebooks and results for the paper (data: [doi:10.5281/zenodo.23150979](https://doi.org/10.5281/zenodo.23150979))
 
 > H.M. Kim, **Cross-Modal Trustworthiness Monitoring for Execution-Stage Perception Security in Autonomous Systems**, submitted to the *Journal of Information Security and Applications* (2026).
+
+> **Patent notice.** The method implemented here is the subject of a pending Korean patent application (KR 10-2026-0083101). The code is released for **noncommercial** research, teaching and evaluation under the PolyForm Noncommercial License 1.0.0, whose patent licence is limited to noncommercial use. Commercial use requires a separate licence; contact homyung.kim@gmail.com.
 
 PL-IDS is a perception-layer intrusion detection monitor. It uses only the **final detections** of an independent camera detector and LiDAR detector plus their calibration (no model internals, no retraining), projects LiDAR boxes into the image, associates the two detection sets, and combines four bounded consistency components into a trustworthiness score
 
@@ -46,7 +48,7 @@ scripts/reproduce_tables.py  recompute the tables from frame_scores.csv (CPU onl
 
 ## Reproducing the tables without a GPU (recommended for reviewers)
 
-1. Download `nb3_scores/frame_scores.csv.gz` from the data bundle (Zenodo, DOI: `<ZENODO-DOI>`).
+1. Download `nb3_scores/frame_scores.csv.gz` from the data bundle (Zenodo, DOI: [10.5281/zenodo.23150979](https://doi.org/10.5281/zenodo.23150979)).
 2. `pip install numpy scipy pandas scikit-learn`
 3. `python scripts/reproduce_tables.py --scores frame_scores.csv.gz`
 
@@ -79,8 +81,9 @@ Create one private Kaggle dataset with the four OpenPCDet checkpoints, attach th
 
 ## Licences
 
-- Code (`*.py`, notebooks): MIT licence, see `LICENSE`.
+- Code (`*.py`, notebooks): PolyForm Noncommercial License 1.0.0, see `LICENSE`. Noncommercial use (research, teaching, peer review, reproduction of the paper) is permitted; the included patent licence covers noncommercial use only. Commercial use requires a separate licence (patent pending, KR 10-2026-0083101).
 - Derived results and data bundle (detections, scores, tables): CC BY-NC-SA 4.0, see `DATA_LICENSE.md`; they are derived from nuScenes and KITTI and inherit their non-commercial share-alike terms.
+- Derived data bundle (detections, attack manifests, per-frame scores): Zenodo, https://doi.org/10.5281/zenodo.23150979 (CC BY-NC-SA 4.0).
 
 ## Citation
 

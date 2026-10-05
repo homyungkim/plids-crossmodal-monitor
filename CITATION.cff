@@ -6,10 +6,14 @@ authors:
     given-names: Ho Myung
     affiliation: "Corporate Research Institute, Wagle Media Co., Ltd."
     email: homyung.kim@gmail.com
-license: MIT
+license: PolyForm-Noncommercial-1.0.0
 version: 1.0.0
 date-released: 2026-10-05
 repository-code: "https://github.com/homyungkim/plids-crossmodal-monitor"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23150979
+    description: "Derived data bundle (Zenodo)"
 preferred-citation:
   type: article
   authors:
