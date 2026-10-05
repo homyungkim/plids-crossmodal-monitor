@@ -4,8 +4,9 @@ title: "PL-IDS: Cross-Modal Trustworthiness Monitoring for Perception Security"
 authors:
   - family-names: Kim
     given-names: Ho Myung
-    affiliation: "Corporate Research Institute, Wagle Media Co., Ltd."
-    email: homyung.kim@gmail.com
+    affiliation: "Department of AI Software, Kyungwoon University"
+    email: khm@ikw.ac.kr
+    orcid: "https://orcid.org/0000-0002-1879-3403"
 license: PolyForm-Noncommercial-1.0.0
 version: 1.0.0
 date-released: 2026-10-05
