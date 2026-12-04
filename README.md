@@ -4,7 +4,7 @@ Code, notebooks and results for the paper (data: [doi:10.5281/zenodo.23150979](h
 
 > H.M. Kim, **Cross-Modal Trustworthiness Monitoring for Execution-Stage Perception Security in Autonomous Systems**, submitted to the *Journal of Information Security and Applications* (2026).
 
-> **Patent notice.** The method implemented here is the subject of a pending Korean patent application (KR 10-2026-0083101). The code is released for **noncommercial** research, teaching and evaluation under the PolyForm Noncommercial License 1.0.0, whose patent licence is limited to noncommercial use. Commercial use requires a separate licence; contact homyung.kim@gmail.com.
+> **Patent notice.** The method implemented here is protected by Korean Patent No. 10-3043260 (registered 30 October 2026; application KR 10-2026-0083101). The code is released for **noncommercial** research, teaching and evaluation under the PolyForm Noncommercial License 1.0.0, whose patent licence is limited to noncommercial use. Commercial use requires a separate licence; contact homyung.kim@gmail.com.
 
 PL-IDS is a perception-layer intrusion detection monitor. It uses only the **final detections** of an independent camera detector and LiDAR detector plus their calibration (no model internals, no retraining), projects LiDAR boxes into the image, associates the two detection sets, and combines four bounded consistency components into a trustworthiness score
 
@@ -82,7 +82,7 @@ Create one private Kaggle dataset with the four OpenPCDet checkpoints, attach th
 
 ## Licences
 
-- Code (`*.py`, notebooks): PolyForm Noncommercial License 1.0.0, see `LICENSE`. Noncommercial use (research, teaching, peer review, reproduction of the paper) is permitted; the included patent licence covers noncommercial use only. Commercial use requires a separate licence (patent pending, KR 10-2026-0083101).
+- Code (`*.py`, notebooks): PolyForm Noncommercial License 1.0.0, see `LICENSE`. Noncommercial use (research, teaching, peer review, reproduction of the paper) is permitted; the included patent licence covers noncommercial use only. Commercial use requires a separate licence (Korean Patent No. 10-3043260).
 - Derived results and data bundle (detections, scores, tables): CC BY-NC-SA 4.0, see `DATA_LICENSE.md`; they are derived from nuScenes and KITTI and inherit their non-commercial share-alike terms.
 - Derived data bundle (detections, attack manifests, per-frame scores): Zenodo, https://doi.org/10.5281/zenodo.23150979 (CC BY-NC-SA 4.0).
 
